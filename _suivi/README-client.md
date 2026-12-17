@@ -1,6 +1,6 @@
 # Communik · Yann Chappuis : maquette du site
 
-Maquette de démonstration, direction « Au-dessus du brouillard ». Adresse : https://communik-maquette.vercel.app (non référencée par Google).
+Maquette de démonstration, direction « Au-dessus du brouillard ». Adresse : https://communik-maquette-gray.vercel.app (non référencée par Google).
 
 ## Pages
 - Accueil : la montée au-dessus de la mer de brouillard (trois situations, trois temps, trois cimes : coaching, formation, médiation), le constat, la sécurité psychologique en bref, les six formations, Yann, la médiation, l'appel « 30 minutes offertes ».
