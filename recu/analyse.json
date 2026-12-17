@@ -1,0 +1,140 @@
+{
+  "dossier": "/home/claude/communik-maquette/recu",
+  "date": "2026-12-16T20:43:11.574Z",
+  "detection": "mesures sharp seulement",
+  "planches": [
+    "planche.jpg"
+  ],
+  "legende_planche": "cadre jaune : sujet ; croix rouge : cadrage ; fond rose : à vérifier",
+  "doublons": [],
+  "images": [
+    {
+      "fichier": "brouillard-coucher.jpg",
+      "nom": "brouillard-coucher",
+      "drapeau": null,
+      "largeur": 1000,
+      "hauteur": 403,
+      "ratio": "2.48",
+      "ratio_valeur": 2.481,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 457551,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 7.7,
+        "l": 100,
+        "h": 92.3,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        64,
+        56
+      ],
+      "cadrage_css": "64% 56%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.49,
+          "ton": "moyen",
+          "recouvre_sujet": 0.78
+        },
+        {
+          "cote": "droite",
+          "score": 0.2,
+          "ton": "moyen",
+          "recouvre_sujet": 0.92
+        },
+        {
+          "cote": "gauche",
+          "score": 0.12,
+          "ton": "moyen",
+          "recouvre_sujet": 0.92
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 54.7,
+        "bruit": 1.67,
+        "compression": 1.01,
+        "faible": true,
+        "raisons": [
+          "1000 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "f8f8f078f8f0e0c0",
+      "drapeaux": [
+        "petite"
+      ]
+    },
+    {
+      "fichier": "yann-chappuis.png",
+      "nom": "yann-chappuis",
+      "drapeau": null,
+      "largeur": 1191,
+      "hauteur": 1636,
+      "ratio": "0.73",
+      "ratio_valeur": 0.728,
+      "orientation": "portrait",
+      "format": "png",
+      "poids": 2751684,
+      "transparence": true,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 95.8,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        47,
+        64
+      ],
+      "cadrage_css": "47% 64%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.32,
+          "ton": "moyen",
+          "recouvre_sujet": 0.96
+        },
+        {
+          "cote": "droite",
+          "score": 0.08,
+          "ton": "moyen",
+          "recouvre_sujet": 0.89
+        },
+        {
+          "cote": "gauche",
+          "score": 0.02,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.96
+        }
+      ],
+      "qualite": {
+        "nettete": 37.2,
+        "bruit": 0.61,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "a4c61317df5e7b3b",
+      "drapeaux": []
+    }
+  ]
+}

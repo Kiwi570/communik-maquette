@@ -1,0 +1,19 @@
+{
+ "id": "20261217-144042-complet-cible-partiel",
+ "date": "2026-12-17T13:45:17.098Z",
+ "date_locale": "2026-12-17T14:45:17+01:00",
+ "niveau": "complet",
+ "pages": "/,/securite-psychologique",
+ "etapes": [
+  "fichiers",
+  "mesures",
+  "fluidite",
+  "mouvement"
+ ],
+ "version": "1",
+ "echecs": 1,
+ "aRegarder": 15,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "échecs"
+}

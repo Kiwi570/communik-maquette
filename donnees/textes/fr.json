@@ -1,0 +1,379 @@
+{
+  "commun": {
+    "navigation": "Navigation principale",
+    "menu": "Menu",
+    "fermer": "Fermer",
+    "actionEntete": "30 min offertes",
+    "appeler": "Appeler",
+    "ecrire": "Écrire",
+    "sommaire": "Sommaire",
+    "retourHaut": "Retour en haut",
+    "maquette": "Maquette de démonstration : les formulaires sont simulés, rien n’est envoyé.",
+    "evitement": "Aller au contenu",
+    "mentionIa": "Illustration générée",
+    "pause": "Pause",
+    "lecture": "Lecture",
+    "introLigne": "Coaching · Formation · Médiation",
+    "mentions": "Mentions légales : à compléter",
+    "confidentialite": "Politique de confidentialité : à compléter",
+    "piedAccroche": "Quand la parole change tout.",
+    "piedLieu": "Lausanne · Suisse romande",
+    "piedContact": "Contact",
+    "piedOffre": "Premier échange : 30 minutes offertes, par téléphone ou en visio.",
+    "aussi": "Personne de confiance en entreprise"
+  },
+  "pages": {
+    "accueil": {
+      "titre": "Communik · Yann Chappuis : coaching, formation et médiation à Lausanne",
+      "description": "Coaching individuel et d’équipe, formations et médiation pour les entreprises et les particuliers. Premier échange de 30 minutes offert, par téléphone ou en visio.",
+      "nav": "Accueil",
+      "partageAlt": "Communik, Yann Chappuis : quand la parole change tout",
+      "accroche": "Quand la parole change tout"
+    },
+    "interventions": {
+      "titre": "Comment j’interviens : coaching, formations, médiation · Communik",
+      "description": "Une équipe qui s’évite, un conflit qui dure, un manager qui s’épuise : la démarche, le coaching, les six formations et la médiation de Yann Chappuis.",
+      "nav": "Interventions",
+      "partageAlt": "Comment j’interviens : coaching, formations, médiation",
+      "accroche": "Coaching, formations, médiation"
+    },
+    "securite": {
+      "titre": "La sécurité psychologique · Communik",
+      "description": "Pourquoi la sécurité psychologique est le premier facteur des équipes qui marchent, comment elle se construit, et quatre questions pour faire le point.",
+      "nav": "Sécurité psychologique",
+      "partageAlt": "La sécurité psychologique, premier facteur des équipes performantes",
+      "accroche": "La sécurité psychologique"
+    },
+    "a-propos": {
+      "titre": "À propos : Yann Chappuis, coach, formateur et médiateur · Communik",
+      "description": "Infirmier de formation, formateur depuis plus de vingt ans, coach et médiateur depuis 2012, formé à la sécurité psychologique.",
+      "nav": "À propos",
+      "partageAlt": "Yann Chappuis, coach, formateur et médiateur",
+      "accroche": "Yann Chappuis"
+    },
+    "contact": {
+      "titre": "Contact : 30 minutes offertes · Communik",
+      "description": "Faisons le point sur votre situation : 30 minutes offertes, par téléphone ou en visio. +41 76 615 13 32, info@communik.ch.",
+      "nav": "Contact",
+      "partageAlt": "Faisons le point : 30 minutes offertes",
+      "accroche": "Faisons le point"
+    },
+    "404": {
+      "titre": "Page introuvable · Communik",
+      "description": "Cette page n’existe pas ou plus.",
+      "nav": "Page introuvable",
+      "partageAlt": "Page introuvable",
+      "accroche": "Page introuvable"
+    }
+  },
+  "accueil": {
+    "moment": {
+      "surtitre": "Coaching · Formation · Médiation · Lausanne",
+      "titreA": "Quand la parole",
+      "titreB": "change tout",
+      "texte": "Pour les équipes, les cadres et les personnes qui veulent retrouver la confiance et mieux se parler.",
+      "action": "Faisons le point",
+      "info": "30 minutes offertes, par téléphone ou en visio",
+      "e1Label": "Dans le brouillard",
+      "s1": "Une équipe qui s’évite.",
+      "s2": "Un conflit qui dure.",
+      "s3": "Un manager qui s’épuise.",
+      "e1Texte": "Ces situations ne se règlent pas seules. Et leur coût grandit avec le temps.",
+      "e2Label": "La brume se lève",
+      "t1Titre": "Faisons le point",
+      "t1": "30 minutes offertes, par téléphone ou en visio.",
+      "t2Titre": "Évaluer",
+      "t2": "Votre environnement, vos enjeux, vos besoins.",
+      "t3Titre": "Accompagner, sur mesure",
+      "t3": "Coaching, formation ou médiation.",
+      "e3Titre": "Au-dessus du brouillard, trois chemins",
+      "c1": "Coaching",
+      "c1d": "Cadres et équipes",
+      "c2": "Formation",
+      "c2d": "Six thèmes, modulables",
+      "c3": "Médiation",
+      "c3d": "Quand le conflit s’enlise",
+      "region": "Comment j’interviens, en trois temps"
+    },
+    "manifeste": {
+      "surtitre": "Le constat",
+      "titreA": "Vos équipes s’engagent sans compter. Mais osent-elles dire quand",
+      "titreB": "ça ne va pas",
+      "titreC": "?",
+      "texte": "Absentéisme, conflits, désengagement : derrière ces mots, il y a souvent des choses qui ne se disent plus. Mon travail : aider vos équipes à retrouver la confiance, et à mieux se parler.",
+      "mots": ["Absentéisme", "Conflits", "Désengagement"]
+    },
+    "securite": {
+      "surtitre": "Ce que la recherche a montré",
+      "titre": "Le premier facteur des équipes qui marchent",
+      "texte": "En 2012, Google étudie 180 de ses équipes (Project Aristotle). Ni les profils, ni les compétences techniques, ni la composition de l’équipe ne font la différence. Cinq facteurs ressortent, et le premier est la sécurité psychologique.",
+      "facteurs": ["Sécurité psychologique", "Fiabilité de l’équipe", "Clarté de la structure", "Sens personnel", "Impact extérieur"],
+      "chiffre": "180",
+      "chiffreLegende": "équipes étudiées par Google",
+      "lien": "Comprendre la sécurité psychologique"
+    },
+    "formations": {
+      "surtitre": "Formations",
+      "titre": "Six formations, de quelques heures à plusieurs jours",
+      "texte": "Une ou deux journées ne suffisent pas à changer une équipe. Mais elles peuvent amorcer une dynamique.",
+      "regleDebut": "Quelques heures",
+      "regleFin": "Plusieurs jours",
+      "regleSur": "ou sur mesure",
+      "principales": "Les trois principales",
+      "autres": "Et aussi",
+      "lien": "Voir les formations en détail",
+      "alt": "Salle de formation lumineuse, chaises en demi-cercle autour d’un tableau à feuilles vierge"
+    },
+    "yann": {
+      "surtitre": "Qui vous accompagne",
+      "titre": "Yann Chappuis",
+      "texte": "Infirmier de formation, je forme des professionnels depuis plus de vingt ans, dans le soin, l’éducation et le monde associatif. Coach et médiateur depuis 2012, je me suis formé à la sécurité psychologique auprès de l’institut Psychsafety.",
+      "c1": "2012",
+      "c1l": "coach et médiateur depuis",
+      "c2": "20 ans",
+      "c2l": "et plus à former des professionnels",
+      "c3": "Des milliers",
+      "c3l": "de personnes formées",
+      "jalon1": "2012 · coach et médiateur",
+      "jalon2": "2025 · sécurité psychologique",
+      "lien": "Mon parcours",
+      "alt": "Yann Chappuis, souriant, en montagne au-dessus d’un lac"
+    },
+    "mediation": {
+      "surtitre": "Médiation",
+      "titre": "Quand le conflit s’enlise",
+      "texte": "Certains conflits durent et coûtent plus cher que prévu. Quand la situation est trop avancée, le coaching ou la formation ne suffisent plus. La médiation offre un cadre structuré, neutre et sécurisé, avec la participation volontaire de chacun.",
+      "p1": "Exprimer les non-dits",
+      "p2": "Discuter les désaccords",
+      "p3": "Négocier des solutions",
+      "engagement": "Un cadre confidentiel, neutre et bienveillant.",
+      "lien": "La médiation en détail",
+      "bulleA": "Ce que je n’ai jamais dit…",
+      "bulleB": "Ce que j’aurais voulu entendre…",
+      "alt": "Vue du dessus d’une table ronde en bois, deux tasses de thé posées face à face"
+    },
+    "appel": {
+      "titreA": "Faisons le point,",
+      "titreB": "en 30 minutes",
+      "texte": "Un premier échange offert, par téléphone ou en visio, pour clarifier votre situation et voir ensemble ce qui pourrait aider.",
+      "action": "Prendre rendez-vous",
+      "ou": "ou appelez directement",
+      "alt": "Coucher de soleil au-dessus d’une mer de brouillard, montagnes au loin"
+    }
+  },
+  "formations": [
+    { "cle": "securite", "titre": "Équipes efficaces et à l’aise : la sécurité psychologique", "public": "Pour cadres et collaborateurs", "principale": true },
+    { "cle": "cnv", "titre": "La Communication Non Violente appliquée au monde professionnel", "public": "Pour mieux se parler, surtout quand c’est difficile", "principale": true },
+    { "cle": "pouvoir", "titre": "Reconnaître les jeux de pouvoir et d’influence", "public": "Conscients et inconscients", "principale": true },
+    { "cle": "duree", "titre": "Tenir dans la durée sans s’épuiser", "public": "Stress et prévention de l’épuisement", "principale": false },
+    { "cle": "corruption", "titre": "Prévenir les risques de corruption", "public": "Risques systémiques et personnels", "principale": false },
+    { "cle": "ralentir", "titre": "Ralentir pour mieux agir", "public": "Pleine conscience, cohérence cardiaque", "principale": false }
+  ],
+  "interventions": {
+    "surtitre": "Comment j’interviens",
+    "titreA": "Une équipe qui s’évite.",
+    "titreB": "Un conflit qui dure.",
+    "titreC": "Un manager qui s’épuise.",
+    "texte": "Ces situations ne se règlent pas seules, et leur coût grandit avec le temps. Chaque accompagnement commence par une évaluation, puis se construit sur mesure.",
+    "action": "Faisons le point",
+    "info": "30 minutes offertes, par téléphone ou en visio",
+    "alt": "Deux fauteuils vides tournés l’un vers l’autre dans une pièce baignée de lumière du matin",
+    "sousNav": "Sur cette page",
+    "ancres": { "demarche": "La démarche", "coaching": "Coaching", "formations": "Formations", "mediation": "Médiation", "confiance": "Personne de confiance" },
+    "demarche": {
+      "titre": "La démarche, en trois temps",
+      "t1Titre": "Faisons le point",
+      "t1": "Un premier échange de 30 minutes, offert, par téléphone ou en visio, pour clarifier la situation.",
+      "t2Titre": "Évaluer",
+      "t2": "Comprendre l’environnement, les enjeux et les besoins, avant de proposer quoi que ce soit.",
+      "t3Titre": "Accompagner, sur mesure",
+      "t3": "Coaching individuel ou d’équipe, formation, médiation : selon ce que la situation demande."
+    },
+    "coaching": {
+      "titre": "Coaching individuel et d’équipe",
+      "cadresTitre": "Pour les cadres",
+      "cadres": "Prendre du recul, retrouver de la marge de manœuvre et ajuster sa posture, notamment pour favoriser la confiance et la sécurité psychologique dans son équipe.",
+      "equipesTitre": "Pour les équipes",
+      "equipes": "Nommer ce qui se passe quand les non-dits s’installent ou que la coopération se fragilise, pour pouvoir avancer à nouveau ensemble.",
+      "action": "Échangeons sur votre situation",
+      "altCadres": "Une chaise vide près d’une grande fenêtre, le matin, un carnet fermé posé sur le rebord",
+      "altEquipes": "Une table ronde et ses chaises légèrement écartées après une réunion, tasses posées, lumière douce"
+    },
+    "formations": {
+      "titre": "Six formations",
+      "citation": "Une ou deux journées ne suffisent pas à changer une équipe. Mais elles peuvent amorcer une dynamique.",
+      "texte": "Je forme des professionnels depuis plus de vingt ans, notamment dans le soin, l’éducation et le monde associatif. Chaque formation est modulable, de quelques heures à plusieurs jours, et peut être construite sur mesure.",
+      "principales": "Trois formations principales",
+      "autres": "Trois autres formations",
+      "action": "Contactez-moi",
+      "sujet": "Demander cette formation"
+    },
+    "mediation": {
+      "titre": "La médiation",
+      "texte": "Certains conflits s’enlisent et coûtent plus cher qu’anticipé. Quand la situation est trop avancée, le coaching et la formation ne suffisent plus, et peuvent même aggraver le conflit.",
+      "cadreTitre": "Un cadre",
+      "cadre": ["Structuré", "Neutre", "Sécurisé", "Volontaire"],
+      "cadreTexte": "La médiation repose sur la participation volontaire de toutes les parties. Si l’une d’elles hésite, je crée d’abord les conditions pour qu’elle puisse s’engager.",
+      "processusTitre": "Trois temps",
+      "p1": "Exprimer les non-dits",
+      "p2": "Discuter les désaccords",
+      "p3": "Négocier des solutions",
+      "engagement": "Mon engagement : un cadre confidentiel, neutre et bienveillant.",
+      "action": "Contactez-moi"
+    },
+    "confiance": {
+      "titre": "Personne de confiance en entreprise",
+      "texte": "J’interviens aussi comme personne de confiance en entreprise (PCE), un interlocuteur extérieur et neutre pour les collaborateurs. Les modalités se précisent lors d’un premier échange.",
+      "action": "En parler"
+    },
+    "fin": {
+      "titre": "Échangeons sur votre situation",
+      "texte": "30 minutes offertes, par téléphone ou en visio.",
+      "action": "Faisons le point"
+    }
+  },
+  "securite": {
+    "surtitre": "La sécurité psychologique",
+    "chiffre": "180",
+    "titreA": "équipes étudiées.",
+    "titreB": "Un facteur en tête.",
+    "texte": "En 2012, Google lance le Project Aristotle pour comprendre ce qui fait une équipe performante. Ni les profils individuels, ni les compétences techniques, ni la composition de l’équipe ne sont déterminants. Le premier facteur, c’est la sécurité psychologique.",
+    "action": "Faisons le point",
+    "info": "30 minutes offertes, par téléphone ou en visio",
+    "pointsLegende": "180 points : les 180 équipes de l’étude",
+    "definition": {
+      "surtitre": "La définition d’Amy Edmondson (Harvard)",
+      "phraseA": "Pouvoir prendre des risques interpersonnels",
+      "phraseB": "sans en payer le prix.",
+      "texte": "Sans cette sécurité, les équipes se replient : elles perdent leur créativité, leur réactivité, leur enthousiasme. Elle n’implique pas de baisser les exigences."
+    },
+    "facteurs": {
+      "titre": "Les cinq facteurs du Project Aristotle",
+      "texte": "Cinq facteurs de performance et de bien-être, par ordre d’importance.",
+      "liste": ["Sécurité psychologique", "Fiabilité de l’équipe", "Clarté de la structure", "Sens personnel", "Impact extérieur"]
+    },
+    "conditions": {
+      "titre": "Quatre conditions, qui se construisent ensemble",
+      "texte": "Timothy Clark identifie quatre conditions. Elles ne viennent pas l’une après l’autre : elles se construisent en parallèle.",
+      "sans": "Sans cela",
+      "liste": [
+        { "nom": "Appartenir", "texte": "Se sentir accepté et traité équitablement.", "sans": "Certains se taisent." },
+        { "nom": "Apprendre", "texte": "Pouvoir se tromper sans étiquette durable.", "sans": "Les erreurs sont cachées." },
+        { "nom": "Contribuer", "texte": "Pouvoir proposer et être entendu au-delà de son poste.", "sans": "L’engagement reste de façade." },
+        { "nom": "Challenger", "texte": "Pouvoir exprimer un désaccord sans risque.", "sans": "Les mauvaises décisions passent, les tensions s’accumulent." }
+      ]
+    },
+    "impact": {
+      "titre": "Quel impact sur les organisations ?",
+      "texte": "Quand les quatre conditions sont présentes, les équipes deviennent plus créatives, plus engagées et plus performantes. Et ce qui pèse diminue.",
+      "hausse": ["Créativité", "Engagement", "Performance"],
+      "baisse": ["Turnover", "Absentéisme", "Tensions"],
+      "hausseTitre": "Augmente",
+      "baisseTitre": "Diminue",
+      "accompagnement": "Pour accompagner ce changement de culture : formations, coaching et points d’étape."
+    },
+    "diagnostic": {
+      "titre": "Et dans votre équipe ?",
+      "texte": "Quatre questions pour faire le point, sans score : chacune ouvre une conversation.",
+      "q": [
+        "Les problèmes remontent-ils rapidement ?",
+        "Après une erreur, cherche-t-on à améliorer le fonctionnement, plutôt qu’à évaluer les fautes individuelles ?",
+        "Chacun partage-t-il ses idées en réunion, sans en retenir ?",
+        "Les désaccords s’expriment-ils ouvertement ?"
+      ],
+      "oui": "Oui",
+      "parfois": "Pas toujours",
+      "non": "Non",
+      "resultatVide": "Répondez aux quatre questions : il n’y a ni bonne ni mauvaise réponse.",
+      "resultatTout": "Quatre « oui » : votre équipe a déjà de solides appuis. Un regard extérieur peut aider à les garder.",
+      "resultatDoute": "Une ou plusieurs réponses hésitent : c’est un bon point de départ pour en parler.",
+      "action": "En parler en 30 minutes",
+      "alt": "Salle de réunion vide, une chaise tournée vers la fenêtre, lumière qui entre",
+      "groupe": "Question"
+    },
+    "ressources": {
+      "titre": "Pour aller plus loin",
+      "liste": [
+        { "titre": "Psychsafety : Organisational Safety and Performance", "note": "En anglais", "url": "https://psychsafety.com" },
+        { "titre": "Les cinq clés de la performance d’équipe selon Google", "note": "Blog Google Cloud", "url": "https://cloud.google.com/blog/fr/products/devops-et-ingenierie-sre/le-succes-par-la-culture-dentreprise-pourquoi-lacceptation-de-lechec-favorise-une-meilleure-livraison-logicielle?hl=fr" },
+        { "titre": "Livre blanc : la sécurité psychologique au travail", "note": "Loyco", "url": "https://www.loyco.ch/actualites/livre-blanc-la-securite-psychologique-au-travail/" }
+      ],
+      "nouvelOnglet": "s’ouvre dans un nouvel onglet"
+    },
+    "fin": {
+      "titre": "Formations, coaching, points d’étape",
+      "texte": "Pour construire la sécurité psychologique dans votre équipe, on commence par 30 minutes offertes.",
+      "action": "Échangeons sur votre situation"
+    }
+  },
+  "apropos": {
+    "surtitre": "À propos",
+    "titreA": "Yann Chappuis",
+    "titreB": "Coach, formateur et médiateur, à Lausanne",
+    "texte": "J’aide les équipes, les cadres et les personnes à retrouver la confiance et à mieux se parler. Quand la parole circule, beaucoup de choses se dénouent.",
+    "action": "Faisons le point",
+    "info": "30 minutes offertes, par téléphone ou en visio",
+    "alt": "Yann Chappuis, souriant, en montagne au-dessus d’un lac",
+    "parcours": {
+      "titre": "Un parcours",
+      "j1Titre": "Infirmier de formation",
+      "j1": "Le soin comme point de départ : l’écoute, et l’attention à ce qui ne se dit pas.",
+      "j2Titre": "Plus de vingt ans de formation",
+      "j2": "Des professionnels du soin, de l’éducation et du monde associatif. Plusieurs milliers de personnes formées.",
+      "j3Titre": "2012 · coach et médiateur",
+      "j3": "Coaching individuel et d’équipe, médiation, personne de confiance en entreprise.",
+      "j4Titre": "2025 · sécurité psychologique",
+      "j4": "Formé auprès de l’institut Psychsafety."
+    },
+    "themes": {
+      "titre": "Les thèmes que je travaille",
+      "liste": ["Communication non violente", "Stress et prévention du burn-out", "Sortir des jeux de pouvoir et de la manipulation", "Estime de soi", "Pleine conscience", "Sécurité psychologique"]
+    },
+    "publics": {
+      "titre": "Avec qui",
+      "texte": "Des entreprises et des particuliers. Des cadres qui veulent prendre du recul, des équipes qui veulent se reparler, des personnes qui traversent une période difficile.",
+      "liste": ["Entreprises", "Cadres", "Équipes", "Particuliers"]
+    },
+    "brouillard": {
+      "titre": "Au-dessus du brouillard",
+      "texte": "La mer de brouillard, vue d’en haut : l’image que j’ai choisie pour ce site. En bas, on ne voit plus loin. Un peu plus haut, le paysage redevient clair.",
+      "alt": "Coucher de soleil au-dessus d’une mer de brouillard, montagnes au loin"
+    },
+    "fin": {
+      "titre": "On en parle ?",
+      "texte": "Le plus simple : un appel de 30 minutes, offert.",
+      "action": "Faisons le point"
+    }
+  },
+  "contact": {
+    "surtitre": "Contact",
+    "titreA": "Faisons le point,",
+    "titreB": "en 30 minutes",
+    "texte": "Un premier échange offert, par téléphone ou en visio, pour clarifier votre situation. Écrivez-moi quelques mots, je vous recontacte.",
+    "info": "30 minutes offertes, par téléphone ou en visio",
+    "alt": "Une tasse fumante et un carnet vierge sur un rebord de fenêtre, une mer de brouillard dehors au lever du soleil",
+    "directTitre": "Ou directement",
+    "telephone": "Téléphone",
+    "email": "E-mail",
+    "lieu": "Lausanne · Suisse romande",
+    "formTitre": "Votre message",
+    "prenom": "Prénom",
+    "nom": "Nom",
+    "emailChamp": "E-mail",
+    "tel": "Téléphone (facultatif)",
+    "sujet": "Ce qui vous amène",
+    "sujets": { "coaching": "Coaching", "formation": "Formation", "mediation": "Médiation", "confiance": "Personne de confiance", "autre": "Autre chose" },
+    "mode": "Je préfère",
+    "modeTel": "Par téléphone",
+    "modeVisio": "En visio",
+    "message": "Message",
+    "donnees": "Vos données servent uniquement à vous répondre (nLPD). <span>Politique de confidentialité : à compléter.</span>",
+    "envoyer": "Envoyer (simulation)"
+  },
+  "introuvable": {
+    "titre": "Perdu dans le brouillard ?",
+    "texte": "Cette page n’existe pas ou plus. Le chemin du retour est juste là.",
+    "retour": "Revenir à l’accueil",
+    "alt": "Un poteau indicateur en bois aux planchettes vierges, dans un brouillard épais"
+  }
+}

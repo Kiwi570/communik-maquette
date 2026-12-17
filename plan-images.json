@@ -1,0 +1,155 @@
+[
+  {
+    "source": "recu/yann-chappuis.png",
+    "nom": "yann-chappuis",
+    "role": "portrait",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      800,
+      1100
+    ],
+    "alt": "Yann Chappuis, souriant, en montagne au-dessus d’un lac",
+    "beaute": 4,
+    "mobile": false,
+    "cadrage": [
+      50,
+      42
+    ],
+    "page": "a-propos"
+  },
+  {
+    "source": "recu/brouillard-coucher.jpg",
+    "nom": "brouillard-coucher",
+    "role": "vignette",
+    "ratio": "5:2",
+    "largeurs": [
+      480,
+      800,
+      1000
+    ],
+    "alt": "Coucher de soleil au-dessus d’une mer de brouillard, montagnes au loin",
+    "beaute": 4,
+    "mobile": false,
+    "cadrage": [
+      50,
+      50
+    ]
+  },
+  {
+    "source": "recu/grok/ouverture-interventions.jpg",
+    "source_mobile": "recu/grok/ouverture-interventions-mobile.jpg",
+    "nom": "grok/ouverture-interventions",
+    "role": "ouverture",
+    "alt": "Deux fauteuils vides tournés l’un vers l’autre dans une pièce baignée de lumière du matin",
+    "mobile": "9:16",
+    "zone_texte": "gauche",
+    "page": "interventions",
+    "emplacement": "Interventions · bandeau d’ouverture",
+    "priorite": "Indispensable",
+    "consigne_scene": "Two empty light oak armchairs with linen cushions facing each other at a slight angle in a quiet, light-filled room, a small round table between them with two ceramic cups, large window on the right with soft early-morning light, pale walls, calm and welcoming, the chairs placed in the right half of the frame",
+    "beaute": 5,
+    "cadrage": [
+      45,
+      62
+    ],
+    "beaute_mobile": 4
+  },
+  {
+    "source": "recu/grok/coaching.jpg",
+    "nom": "grok/coaching",
+    "role": "carte-service",
+    "alt": "Une chaise vide près d’une grande fenêtre, le matin, un carnet fermé posé sur le rebord",
+    "page": "interventions",
+    "emplacement": "Interventions · coaching",
+    "priorite": "Indispensable",
+    "consigne_scene": "A single empty linen armchair beside a tall window at dawn, a closed plain notebook and a pencil resting on the window sill, soft blue-grey morning mist outside the glass, a feeling of stepping back and breathing, minimalist interior",
+    "beaute": 5
+  },
+  {
+    "source": "recu/grok/equipe.jpg",
+    "nom": "grok/equipe",
+    "role": "carte-service",
+    "alt": "Une table ronde et ses chaises légèrement écartées après une réunion, tasses posées, lumière douce",
+    "page": "interventions",
+    "emplacement": "Interventions · coaching d’équipe",
+    "priorite": "Conseillée",
+    "consigne_scene": "A round light oak meeting table with six empty chairs slightly pushed back as if a conversation just ended, a few ceramic cups and blank sticky notes in pale colours on the table, soft daylight from a large window, warm and human atmosphere",
+    "beaute": 4
+  },
+  {
+    "source": "recu/grok/formation.jpg",
+    "nom": "grok/formation",
+    "role": "carte-service",
+    "alt": "Salle de formation lumineuse, chaises en demi-cercle autour d’un tableau à feuilles vierge",
+    "page": "accueil",
+    "emplacement": "Accueil et Interventions · formations",
+    "priorite": "Indispensable",
+    "consigne_scene": "A bright training room with empty chairs arranged in a loose semicircle facing a blank flip chart on an easel, plain white paper, large windows with soft morning light, light wood floor, inviting and open",
+    "beaute": 4
+  },
+  {
+    "source": "recu/grok/mediation.jpg",
+    "nom": "grok/mediation",
+    "role": "carte-service",
+    "alt": "Vue du dessus d’une table ronde en bois, deux tasses de thé posées face à face",
+    "page": "accueil",
+    "emplacement": "Accueil et Interventions · médiation",
+    "priorite": "Indispensable",
+    "consigne_scene": "Top-down view of a round pale oak table, two matte ceramic cups of tea placed on opposite sides facing each other, a small glass carafe of water in the middle, soft natural light and gentle shadows, quiet and neutral",
+    "beaute": 4,
+    "cadrage": [
+      50,
+      50
+    ]
+  },
+  {
+    "source": "recu/grok/contact.jpg",
+    "source_mobile": "recu/grok/contact-mobile.jpg",
+    "nom": "grok/contact",
+    "role": "ouverture",
+    "alt": "Une tasse fumante et un carnet vierge sur un rebord de fenêtre, une mer de brouillard dehors au lever du soleil",
+    "mobile": "9:16",
+    "zone_texte": "gauche",
+    "page": "contact",
+    "emplacement": "Contact · ouverture",
+    "priorite": "Indispensable",
+    "consigne_scene": "A steaming ceramic mug and an open blank notebook with a pencil on a wide wooden window sill, outside the window a soft sea of fog below at sunrise with warm apricot light, cosy and calm, objects in the right half of the frame",
+    "beaute": 5,
+    "cadrage": [
+      60,
+      62
+    ],
+    "beaute_mobile": 4
+  },
+  {
+    "source": "recu/grok/diagnostic.jpg",
+    "nom": "grok/diagnostic",
+    "role": "section-fond",
+    "alt": "Salle de réunion vide, une chaise tournée vers la fenêtre, lumière qui entre",
+    "zone_texte": "gauche",
+    "mobile": "9:16",
+    "page": "securite-psychologique",
+    "emplacement": "Sécurité psychologique · et dans votre équipe ?",
+    "priorite": "Conseillée",
+    "consigne_scene": "An empty meeting room in soft morning light, chairs around a long table, one chair turned away from the table toward the window, light streaming in, quiet and slightly contemplative, the room in the right half of the frame",
+    "beaute": 4
+  },
+  {
+    "source": "recu/grok/404.jpg",
+    "nom": "grok/404",
+    "role": "404",
+    "alt": "Un poteau indicateur en bois aux planchettes vierges, dans un brouillard épais",
+    "mobile": "9:16",
+    "zone_texte": "gauche",
+    "page": "404",
+    "emplacement": "Page 404 · image",
+    "priorite": "Conseillée",
+    "consigne_scene": "A lone weathered wooden signpost with three blank boards pointing in different directions, standing in thick soft fog, the sun a pale disc behind the mist, gentle and a little humorous, signpost in the right third of the frame",
+    "beaute": 4,
+    "cadrage": [
+      72,
+      55
+    ]
+  }
+]

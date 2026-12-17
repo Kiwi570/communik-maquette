@@ -1,0 +1,18 @@
+{
+ "id": "20261217-115642-rapide-cible-partiel",
+ "date": "2026-12-17T10:59:14.800Z",
+ "date_locale": "2026-12-17T11:59:14+01:00",
+ "niveau": "rapide",
+ "pages": "/,/interventions,/securite-psychologique,/a-propos",
+ "etapes": [
+  "fichiers",
+  "mesures",
+  "mouvement"
+ ],
+ "version": "1",
+ "echecs": 1,
+ "aRegarder": 22,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "échecs"
+}

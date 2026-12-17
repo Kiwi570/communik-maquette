@@ -1,0 +1,12 @@
+… fichiers
+  fait en 0 s
+… mesures
+  fait en 10 s
+… mesures:balayage
+  fait en 0 s
+… mouvement
+  fait en 39 s
+
+Échecs : 2 · À regarder : 6 · Non lancé : 0
+Relancer seulement ce qui a échoué : node _audit/audit.mjs --rapide --pages=/ --seulement=fichiers,mesures,mouvement
+Rapport : /home/claude/communik-maquette/_audit/rapport/rapport.md (passe 20261217-114206-rapide-cible-partiel)

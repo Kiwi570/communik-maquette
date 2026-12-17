@@ -1,0 +1,37 @@
+… fichiers
+  fait en 0 s
+… ouverture
+  fait en 7 s
+… mesures
+  fait en 7 s
+… mesures:balayage
+  fait en 0 s
+… films
+  fait en 32 s
+… bords
+  fait en 10 s
+… parcours:intro
+  fait en 17 s
+… parcours:menu
+  fait en 4 s
+… parcours:liens
+  fait en 7 s
+… parcours:hauteur
+  fait en 7 s
+… parcours:projet
+  fait en 0 s
+… ecran
+  fait en 3 s
+… fluidite
+  fait en 43 s
+… mouvement
+  fait en 13 s
+… vitesse
+  fait en 3 s
+… captures
+  fait en 18 s
+… safari
+  fait en 0 s
+
+Échecs : 0 · À regarder : 6 · Non lancé : 1
+Rapport : /home/claude/communik-maquette/_audit/rapport/rapport.md (passe 20261217-115250-rapide-cible)

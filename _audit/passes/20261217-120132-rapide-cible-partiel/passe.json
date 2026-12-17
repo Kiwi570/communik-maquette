@@ -1,0 +1,16 @@
+{
+ "id": "20261217-120132-rapide-cible-partiel",
+ "date": "2026-12-17T11:02:11.786Z",
+ "date_locale": "2026-12-17T12:02:11+01:00",
+ "niveau": "rapide",
+ "pages": "/",
+ "etapes": [
+  "mouvement"
+ ],
+ "version": "1",
+ "echecs": 1,
+ "aRegarder": 0,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "échecs"
+}

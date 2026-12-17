@@ -1,0 +1,15 @@
+{
+  "nom": "Communik",
+  "adresse": "https://communik-maquette.vercel.app",
+  "siteActuel": "www.communik.ch",
+  "version": 1,
+  "langues": ["fr"],
+  "navigation": ["accueil", "interventions", "securite", "a-propos", "contact"],
+  "actionEntete": { "page": "contact" },
+  "couleurs": { "fond": "#172235", "texte": "#EEF1F5", "voile": "#172235", "theme": "#172235", "ouverture": "#172235", "menu": "#172235" },
+  "formeVoile": "vague",
+  "contact": { "telephone": "+41 76 615 13 32", "telephoneLien": "+41766151332", "email": "info@communik.ch", "adresse": "Lausanne · Suisse romande" },
+  "polices": ["/assets/fonts/newsreader-latin-400-normal.woff2", "/assets/fonts/dm-sans-latin-400-normal.woff2"],
+  "imagePartage": "yann-chappuis-800.webp",
+  "curseur": false
+}

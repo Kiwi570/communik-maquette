@@ -1,0 +1,38 @@
+… fichiers
+  fait en 0 s
+… ouverture
+  fait en 7 s
+… mesures
+  fait en 8 s
+… mesures:balayage
+  fait en 0 s
+… films
+  fait en 32 s
+… bords
+  fait en 10 s
+… parcours:intro
+  fait en 17 s
+… parcours:menu
+  fait en 4 s
+… parcours:liens
+  fait en 7 s
+… parcours:hauteur
+  fait en 7 s
+… parcours:projet
+  fait en 0 s
+… ecran
+  fait en 3 s
+… fluidite
+  fait en 44 s
+… mouvement
+  fait en 23 s
+… vitesse
+  fait en 3 s
+… captures
+  fait en 20 s
+… safari
+  fait en 0 s
+
+Échecs : 2 · À regarder : 10 · Non lancé : 1
+Relancer seulement ce qui a échoué : node _audit/audit.mjs --rapide --pages=/,/a-propos --seulement=fichiers,mesures
+Rapport : /home/claude/communik-maquette/_audit/rapport/rapport.md (passe 20261217-114946-rapide-cible)

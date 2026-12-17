@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Communik · Yann Chappuis : coaching, formation et médiation à Lausanne</title>
+<meta name="description" content="Coaching individuel et d’équipe, formations et médiation pour les entreprises et les particuliers. Premier échange de 30 minutes offert, par téléphone ou en visio.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://communik-maquette.vercel.app/">
+<style>:root{--fond:#172235;--texte:#EEF1F5;--voile-fond:#172235;--ouverture-fond:#172235;--menu-fond:#172235}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/newsreader-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<style>@font-face{font-family:'Newsreader';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'DM Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Newsreader repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'DM Sans repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#172235">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Communik">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Communik · Yann Chappuis : coaching, formation et médiation à Lausanne">
+<meta property="og:description" content="Coaching individuel et d’équipe, formations et médiation pour les entreprises et les particuliers. Premier échange de 30 minutes offert, par téléphone ou en visio.">
+<meta property="og:url" content="https://communik-maquette.vercel.app/">
+<meta property="og:image" content="https://communik-maquette.vercel.app/assets/partage/accueil-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Communik, Yann Chappuis : quand la parole change tout">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Communik · Yann Chappuis","url":"https://communik-maquette.vercel.app/","telephone":"+41766151332","email":"info@communik.ch","areaServed":"Suisse romande","address":{"@type":"PostalAddress","addressLocality":"Lausanne","addressCountry":"CH"},"founder":{"@type":"Person","name":"Yann Chappuis"},"description":"Coaching individuel et d'équipe, formations et médiation pour les entreprises et les particuliers, à Lausanne. Personne de confiance en entreprise."}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="vague" aria-hidden="true"><svg class="voile-vague voile-vague--haut" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C 240 20 480 20 720 70 S 1200 130 1440 40 V 120 H 0 Z"/></svg><svg class="voile-vague voile-vague--bas" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C 240 100 480 100 720 50 S 1200 -10 1440 80 V 0 H 0 Z"/></svg><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="56" height="56"><span data-voile-libelle>Accueil</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <img class="ouverture-logo" src="/assets/images/logo-clair.svg" alt="" width="64" height="64" data-ouverture-objet>
+  <p class="ouverture-nom">Communik</p>
+  <span class="ouverture-trait"></span>
+  <p class="ouverture-ligne">Coaching · Formation · Médiation</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Communik" data-libelle="Accueil" aria-current="page">
+      <img src="/assets/images/logo.svg" alt="" width="36" height="36"><span>Communik</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/interventions" data-libelle="Interventions">Interventions</a></li><li><a href="/securite-psychologique" data-libelle="Sécurité psychologique">Sécurité psychologique</a></li><li><a href="/a-propos" data-libelle="À propos">À propos</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton bouton--entete" href="/contact" data-libelle="Contact">30 min offertes</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil" aria-current="page">Accueil</a></li><li style="--i:1"><a href="/interventions" class="menu-lien" data-libelle="Interventions">Interventions</a></li><li style="--i:2"><a href="/securite-psychologique" class="menu-lien" data-libelle="Sécurité psychologique">Sécurité psychologique</a></li><li style="--i:3"><a href="/a-propos" class="menu-lien" data-libelle="À propos">À propos</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p><a class="bouton" href="tel:+41766151332">Appeler +41 76 615 13 32</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="brume" id="debut" data-moment data-scene aria-labelledby="titre-accueil">
+  <div class="brume-cadre" data-collant>
+    <div class="brume-ciel" aria-hidden="true"></div>
+    <div class="brume-soleil" data-iris-centre="disque" aria-hidden="true"></div>
+    <div class="brume-monts" aria-hidden="true" data-effet="montee-brouillard"><svg class="monts monts--large" viewBox="0 0 1600 400" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+  <defs><linearGradient id="pres-degrade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1F2D46"/><stop offset=".55" stop-color="#26364F"/><stop offset=".82" stop-color="#6F7F98"/><stop offset="1" stop-color="#DCE3EA"/></linearGradient></defs>
+  <path class="monts-loin" d="M0 400V236L140 198L230 222L330 150L420 184L520 128L600 166L700 108L780 146L880 88L980 136L1060 98L1160 146L1280 102L1380 156L1480 118L1600 166V400Z"/>
+  <path class="monts-pres" d="M0 400V292L90 256L170 276L260 212L330 236L400 95L455 150L500 136L560 206L640 172L720 122L800 40L860 106L905 96L960 160L1040 142L1110 176L1200 70L1255 130L1300 120L1370 190L1440 166L1520 222L1600 202V400Z"/>
+  <path class="monts-neige" d="M400 95L424 120L414 118L404 128L394 117L382 124ZM800 40L830 76L816 72L806 84L795 71L781 79L770 74ZM1200 70L1226 99L1214 96L1204 106L1193 95L1180 101Z"/>
+</svg><svg class="monts monts--etroit" viewBox="0 0 400 360" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+  <defs><linearGradient id="pres-degrade-e" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1F2D46"/><stop offset=".55" stop-color="#26364F"/><stop offset=".82" stop-color="#6F7F98"/><stop offset="1" stop-color="#DCE3EA"/></linearGradient></defs>
+  <path class="monts-loin" d="M0 360V200L60 160L120 186L170 120L230 152L280 104L340 140L400 112V360Z"/>
+  <path class="monts-pres" d="M0 360V252L40 228L70 206L100 120L125 150L150 140L175 176L200 55L228 110L250 100L275 150L300 85L322 120L345 114L370 170L400 160V360Z"/>
+  <path class="monts-neige" d="M100 120L114 136L108 135L102 142L95 134L88 138ZM200 55L217 78L209 76L203 84L196 75L188 80ZM300 85L315 103L308 101L302 108L295 100L288 104Z"/>
+</svg></div>
+    <canvas class="brume-canvas" aria-hidden="true" data-audit-ignorer></canvas>
+    <div class="brume-repli" aria-hidden="true"></div>
+    <div class="brume-etapes">
+      <div class="brume-etape brume-etape--0 actif" data-etape="0">
+        <p class="surtitre brume-surtitre">Coaching · Formation · Médiation · Lausanne</p>
+        <h1 id="titre-accueil" class="brume-titre" data-anime="gsap"><span class="brume-ligne">Quand la parole</span> <span class="brume-ligne"><em>change tout</em></span></h1>
+        <p class="brume-texte">Pour les équipes, les cadres et les personnes qui veulent retrouver la confiance et mieux se parler.</p>
+        <p class="brume-actions">
+          <a href="/contact" class="bouton" data-libelle="Contact" data-action-principale data-survol="magnetique">Faisons le point</a>
+          <span class="brume-info" data-info-cle>30 minutes offertes, par téléphone ou en visio</span>
+        </p>
+      </div>
+      <div class="brume-etape brume-etape--1" data-etape="1">
+        <p class="surtitre">Dans le brouillard</p>
+        <ul class="brume-fiches" role="list">
+          <li class="brume-fiche" style="--i:0">Une équipe qui s’évite.</li>
+          <li class="brume-fiche" style="--i:1">Un conflit qui dure.</li>
+          <li class="brume-fiche" style="--i:2">Un manager qui s’épuise.</li>
+        </ul>
+        <p class="brume-note">Ces situations ne se règlent pas seules. Et leur coût grandit avec le temps.</p>
+      </div>
+      <div class="brume-etape brume-etape--2" data-etape="2">
+        <p class="surtitre">La brume se lève</p>
+        <ol class="brume-temps" aria-label="Comment j’interviens, en trois temps">
+          <li style="--i:0"><span class="brume-num" aria-hidden="true">1</span><strong>Faisons le point</strong><span>30 minutes offertes, par téléphone ou en visio.</span></li>
+          <li style="--i:1"><span class="brume-num" aria-hidden="true">2</span><strong>Évaluer</strong><span>Votre environnement, vos enjeux, vos besoins.</span></li>
+          <li style="--i:2"><span class="brume-num" aria-hidden="true">3</span><strong>Accompagner, sur mesure</strong><span>Coaching, formation ou médiation.</span></li>
+        </ol>
+      </div>
+      <div class="brume-etape brume-etape--3" data-etape="3">
+        <h2 class="brume-sommet-titre">Au-dessus du brouillard, trois chemins</h2>
+      </div>
+    </div>
+    <ul class="brume-cimes" role="list">
+      <li class="cime cime--1"><a href="/interventions#coaching" class="cime-lien" data-libelle="Interventions"><strong>Coaching</strong><span>Cadres et équipes</span></a></li>
+      <li class="cime cime--2"><a href="/interventions#formations" class="cime-lien" data-libelle="Interventions"><strong>Formation</strong><span>Six thèmes, modulables</span></a></li>
+      <li class="cime cime--3"><a href="/interventions#mediation" class="cime-lien" data-libelle="Interventions"><strong>Médiation</strong><span>Quand le conflit s’enlise</span></a></li>
+    </ul>
+  </div>
+</section>
+<section class="constat fond-brume" id="constat">
+  <div class="conteneur constat-grille">
+    <p class="surtitre" data-anime>Le constat</p>
+    <h2 class="constat-titre" data-anime>Vos équipes s’engagent sans compter. Mais osent-elles dire quand <span class="bulle-mots" data-effet="bulle-qui-se-dit"><em>ça ne va pas</em></span>&nbsp;?</h2>
+    <div class="constat-corps">
+      <p data-anime="mots">Absentéisme, conflits, désengagement : derrière ces mots, il y a souvent des choses qui ne se disent plus. Mon travail : aider vos équipes à retrouver la confiance, et à mieux se parler.</p>
+      <ul class="constat-mots" role="list" data-anime="cascade"><li>Absentéisme</li><li>Conflits</li><li>Désengagement</li></ul>
+    </div>
+  </div>
+</section>
+<section class="facteur" id="securite">
+  <div class="conteneur facteur-grille">
+    <div class="facteur-texte">
+      <p class="surtitre" data-anime>Ce que la recherche a montré</p>
+      <h2 data-anime="lignes">Le premier facteur des équipes qui marchent</h2>
+      <p data-anime>En 2012, Google étudie 180 de ses équipes (Project Aristotle). Ni les profils, ni les compétences techniques, ni la composition de l’équipe ne font la différence. Cinq facteurs ressortent, et le premier est la sécurité psychologique.</p>
+      <p data-anime><a href="/securite-psychologique" class="lien-fleche" data-libelle="Sécurité psychologique">Comprendre la sécurité psychologique</a></p>
+    </div>
+    <div class="facteur-visuel">
+      <p class="facteur-chiffre"><span class="facteur-nombre" data-compteur="180">180</span><span class="facteur-legende">équipes étudiées par Google</span></p>
+      <ol class="facteur-liste" data-effet="premier-facteur"><li style="--i:0"><span class="facteur-nom">Sécurité psychologique</span><span class="facteur-barre" aria-hidden="true"></span></li><li style="--i:1"><span class="facteur-nom">Fiabilité de l’équipe</span><span class="facteur-barre" aria-hidden="true"></span></li><li style="--i:2"><span class="facteur-nom">Clarté de la structure</span><span class="facteur-barre" aria-hidden="true"></span></li><li style="--i:3"><span class="facteur-nom">Sens personnel</span><span class="facteur-barre" aria-hidden="true"></span></li><li style="--i:4"><span class="facteur-nom">Impact extérieur</span><span class="facteur-barre" aria-hidden="true"></span></li></ol>
+    </div>
+  </div>
+</section>
+<section class="formations fond-brume" id="formations">
+  <div class="conteneur">
+    <div class="formations-tete">
+      <div>
+        <p class="surtitre" data-anime>Formations</p>
+        <h2 data-anime="lignes">Six formations, de quelques heures à plusieurs jours</h2>
+        <p data-anime>Une ou deux journées ne suffisent pas à changer une équipe. Mais elles peuvent amorcer une dynamique.</p>
+      </div>
+      <figure class="media formations-media" data-grok data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/formation-1168.webp" srcset="/assets/images/grok/formation-480.webp 480w, /assets/images/grok/formation-640.webp 640w, /assets/images/grok/formation-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 40vw" alt="Salle de formation lumineuse, chaises en demi-cercle autour d’un tableau à feuilles vierge" width="1168" height="779" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+    </div>
+    <div class="regle" data-effet="regle-modulable" aria-hidden="true">
+      <span class="regle-borne">Quelques heures</span>
+      <span class="regle-piste"><span class="regle-trait"></span><span class="regle-curseur"></span></span>
+      <span class="regle-borne">Plusieurs jours <em>ou sur mesure</em></span>
+    </div>
+    <div class="formations-listes">
+      <div>
+        <h3 class="formations-sous" data-anime>Les trois principales</h3>
+        <ul class="formations-cartes" role="list" data-anime="cascade"><li class="formation-carte"><span class="formation-pastille formation-pastille--securite" aria-hidden="true"></span><strong>Équipes efficaces et à l’aise : la sécurité psychologique</strong><span>Pour cadres et collaborateurs</span></li><li class="formation-carte"><span class="formation-pastille formation-pastille--cnv" aria-hidden="true"></span><strong>La Communication Non Violente appliquée au monde professionnel</strong><span>Pour mieux se parler, surtout quand c’est difficile</span></li><li class="formation-carte"><span class="formation-pastille formation-pastille--pouvoir" aria-hidden="true"></span><strong>Reconnaître les jeux de pouvoir et d’influence</strong><span>Conscients et inconscients</span></li></ul>
+      </div>
+      <div>
+        <h3 class="formations-sous" data-anime>Et aussi</h3>
+        <ul class="formations-autres" role="list" data-anime="cascade"><li><strong>Tenir dans la durée sans s’épuiser</strong><span>Stress et prévention de l’épuisement</span></li><li><strong>Prévenir les risques de corruption</strong><span>Risques systémiques et personnels</span></li><li><strong>Ralentir pour mieux agir</strong><span>Pleine conscience, cohérence cardiaque</span></li></ul>
+        <p data-anime><a href="/interventions#formations" class="lien-fleche" data-libelle="Interventions">Voir les formations en détail</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="yann" id="yann">
+  <div class="conteneur yann-grille">
+    <figure class="media yann-media" data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 40%">
+  <picture>
+    <img src="/assets/images/yann-chappuis-1100.webp" srcset="/assets/images/yann-chappuis-480.webp 480w, /assets/images/yann-chappuis-800.webp 800w, /assets/images/yann-chappuis-1100.webp 1100w" sizes="(max-width: 760px) 100vw, 40vw" alt="Yann Chappuis, souriant, en montagne au-dessus d’un lac" width="1100" height="1375" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div class="yann-texte">
+      <p class="surtitre" data-anime>Qui vous accompagne</p>
+      <h2 data-anime="lignes">Yann Chappuis</h2>
+      <p data-anime="mots">Infirmier de formation, je forme des professionnels depuis plus de vingt ans, dans le soin, l’éducation et le monde associatif. Coach et médiateur depuis 2012, je me suis formé à la sécurité psychologique auprès de l’institut Psychsafety.</p>
+      <dl class="yann-chiffres" data-anime="cascade">
+        <div><dt>2012</dt><dd>coach et médiateur depuis</dd></div>
+        <div><dt>20 ans</dt><dd>et plus à former des professionnels</dd></div>
+        <div><dt>Des milliers</dt><dd>de personnes formées</dd></div>
+      </dl>
+      <div class="parcours-ligne" aria-hidden="true"><span class="parcours-trait" data-effet="ligne-du-parcours"></span><span class="parcours-jalon parcours-jalon--a">2012 · coach et médiateur</span><span class="parcours-jalon parcours-jalon--b">2025 · sécurité psychologique</span></div>
+      <p data-anime><a href="/a-propos" class="lien-fleche" data-libelle="À propos">Mon parcours</a></p>
+    </div>
+  </div>
+</section>
+<section class="mediation fond-brume" id="mediation">
+  <div class="conteneur mediation-grille">
+    <div class="mediation-texte">
+      <p class="surtitre" data-anime>Médiation</p>
+      <h2 data-anime="lignes">Quand le conflit s’enlise</h2>
+      <p data-anime>Certains conflits durent et coûtent plus cher que prévu. Quand la situation est trop avancée, le coaching ou la formation ne suffisent plus. La médiation offre un cadre structuré, neutre et sécurisé, avec la participation volontaire de chacun.</p>
+      <ol class="mediation-temps" role="list" data-anime="cascade">
+        <li>Exprimer les non-dits</li><li>Discuter les désaccords</li><li>Négocier des solutions</li>
+      </ol>
+      <p class="mediation-engagement" data-anime>Un cadre confidentiel, neutre et bienveillant.</p>
+      <p data-anime><a href="/interventions#mediation" class="lien-fleche" data-libelle="Interventions">La médiation en détail</a></p>
+    </div>
+    <div class="mediation-visuel">
+      <figure class="media mediation-media" data-grok data-fx="zoom" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/mediation-1168.webp" srcset="/assets/images/grok/mediation-480.webp 480w, /assets/images/grok/mediation-640.webp 640w, /assets/images/grok/mediation-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 45vw" alt="Vue du dessus d’une table ronde en bois, deux tasses de thé posées face à face" width="1168" height="779" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+      <div class="bulles" aria-hidden="true">
+        <span class="bulle bulle--a" data-effet="bulles-qui-se-rejoignent"></span>
+        <span class="bulle bulle--b" data-effet="bulles-qui-se-rejoignent"></span>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="appel" id="appel">
+  <span class="appel-soleil" data-effet="aube" aria-hidden="true"></span>
+  <div class="conteneur appel-grille">
+    <div class="appel-texte">
+      <h2 class="appel-titre" data-anime="lignes">Faisons le point, <em>en 30 minutes</em></h2>
+      <p data-anime>Un premier échange offert, par téléphone ou en visio, pour clarifier votre situation et voir ensemble ce qui pourrait aider.</p>
+      <p class="appel-actions" data-anime>
+        <a href="/contact" class="bouton" data-libelle="Contact" data-survol="magnetique">Prendre rendez-vous</a>
+      </p>
+      <p class="appel-direct" data-anime>ou appelez directement <a href="tel:+41766151332">+41 76 615 13 32</a></p>
+    </div>
+    <figure class="media appel-media" data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/brouillard-coucher-1000.webp" srcset="/assets/images/brouillard-coucher-480.webp 480w, /assets/images/brouillard-coucher-800.webp 800w, /assets/images/brouillard-coucher-1000.webp 1000w" sizes="(max-width: 760px) 100vw, 45vw" alt="Coucher de soleil au-dessus d’une mer de brouillard, montagnes au loin" width="1000" height="400" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <p class="pied-logo"><img src="/assets/images/logo.svg" alt="" width="40" height="40"><strong>Communik</strong></p>
+      <p class="pied-accroche">Quand la parole change tout.</p>
+      <p>Premier échange : 30 minutes offertes, par téléphone ou en visio.</p>
+    </div>
+    <div>
+      <p class="pied-titre">Contact</p>
+      <p>Yann Chappuis<br>Lausanne · Suisse romande<br><a href="tel:+41766151332">+41 76 615 13 32</a><br><a href="mailto:info@communik.ch">info@communik.ch</a></p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p class="pied-titre">Sommaire</p>
+      <ul><li><a href="/" data-libelle="Accueil" aria-current="page">Accueil</a></li><li><a href="/interventions" data-libelle="Interventions">Interventions</a></li><li><a href="/securite-psychologique" data-libelle="Sécurité psychologique">Sécurité psychologique</a></li><li><a href="/a-propos" data-libelle="À propos">À propos</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+  </div>
+  <div class="conteneur pied-bas">
+    <p>Mentions légales : à compléter · Politique de confidentialité : à compléter</p>
+    <p>Maquette de démonstration : les formulaires sont simulés, rien n’est envoyé.</p>
+    <p><a href="#haut" data-sans-transition>Retour en haut</a> · © Communik</p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+41766151332">Appeler</a>
+  <a class="bouton" href="/contact" data-libelle="Contact">30 min offertes</a>
+</div>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Communik · Yann Chappuis",
+  "url": "https://communik-maquette.vercel.app/",
+  "telephone": "+41766151332",
+  "email": "info@communik.ch",
+  "areaServed": "Suisse romande",
+  "address": { "@type": "PostalAddress", "addressLocality": "Lausanne", "addressCountry": "CH" },
+  "founder": { "@type": "Person", "name": "Yann Chappuis" },
+  "description": { "fr": "Coaching individuel et d'équipe, formations et médiation pour les entreprises et les particuliers, à Lausanne. Personne de confiance en entreprise." }
+}

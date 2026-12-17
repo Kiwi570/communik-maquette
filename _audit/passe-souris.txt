@@ -1,0 +1,6 @@
+… mouvement
+  fait en 39 s
+
+Échecs : 1 · À regarder : 0 · Non lancé : 0
+Relancer seulement ce qui a échoué : node _audit/audit.mjs --rapide --pages=/ --seulement=fichiers,mouvement
+Rapport : /home/claude/communik-maquette/_audit/rapport/rapport.md (passe 20261217-120132-rapide-cible-partiel)

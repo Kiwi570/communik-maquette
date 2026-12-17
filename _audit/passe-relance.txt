@@ -1,0 +1,7 @@
+… fichiers
+  fait en 0 s
+… fluidite
+  fait en 51 s
+
+Échecs : 0 · À regarder : 2 · Non lancé : 0
+Rapport : /home/claude/communik-maquette/_audit/rapport/rapport.md (passe 20261217-144759-complet-cible-partiel)

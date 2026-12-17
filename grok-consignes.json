@@ -1,0 +1,146 @@
+{
+  "client": "Communik",
+  "activite": "conseil",
+  "direction": "Au-dessus du brouillard",
+  "date": "2026-12-16T20:37:19.142Z",
+  "images": [
+    {
+      "nom": "grok/ouverture-interventions",
+      "fichier": "ouverture-interventions.jpg",
+      "page": "interventions",
+      "emplacement": "Interventions · bandeau d’ouverture (ordinateur)",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "Two empty light oak armchairs with linen cushions facing each other at a slight angle in a quiet, light-filled room, a small round table between them with two ceramic cups, large window on the right with soft early-morning light, pale walls, calm and welcoming, the chairs placed in the right half of the frame. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Cinematic editorial photograph, calm, clear and quietly hopeful mood, palette of deep night blue, pale mist grey, soft cool blue-grey and a touch of warm apricot dawn light, soft early-morning light, low warm sun just above the horizon, tactile pale oak, raw linen, matte ceramic and frosted glass, set in a quiet light-filled room in a modern Swiss office on a clear winter morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/ouverture-interventions",
+      "fichier": "ouverture-interventions-mobile.jpg",
+      "page": "interventions",
+      "emplacement": "Interventions · bandeau d’ouverture (téléphone)",
+      "role": "ouverture",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "Two empty light oak armchairs with linen cushions facing each other at a slight angle in a quiet, light-filled room, a small round table between them with two ceramic cups, large window on the right with soft early-morning light, pale walls, calm and welcoming, the chairs placed in the right half of the frame. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Cinematic editorial photograph, calm, clear and quietly hopeful mood, palette of deep night blue, pale mist grey, soft cool blue-grey and a touch of warm apricot dawn light, soft early-morning light, low warm sun just above the horizon, tactile pale oak, raw linen, matte ceramic and frosted glass, set in a quiet light-filled room in a modern Swiss office on a clear winter morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/coaching",
+      "fichier": "coaching.jpg",
+      "page": "interventions",
+      "emplacement": "Interventions · coaching",
+      "role": "carte-service",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "texte parasite"
+      ],
+      "consigne": "A single empty linen armchair beside a tall window at dawn, a closed plain notebook and a pencil resting on the window sill, soft blue-grey morning mist outside the glass, a feeling of stepping back and breathing, minimalist interior. Landscape composition, aspect ratio 3:2. Cinematic editorial photograph, calm, clear and quietly hopeful mood, palette of deep night blue, pale mist grey, soft cool blue-grey and a touch of warm apricot dawn light, soft early-morning light, low warm sun just above the horizon, tactile pale oak, raw linen, matte ceramic and frosted glass, set in a quiet light-filled room in a modern Swiss office on a clear winter morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/equipe",
+      "fichier": "equipe.jpg",
+      "page": "interventions",
+      "emplacement": "Interventions · coaching d’équipe",
+      "role": "carte-service",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A round light oak meeting table with six empty chairs slightly pushed back as if a conversation just ended, a few ceramic cups and blank sticky notes in pale colours on the table, soft daylight from a large window, warm and human atmosphere. Landscape composition, aspect ratio 3:2. Cinematic editorial photograph, calm, clear and quietly hopeful mood, palette of deep night blue, pale mist grey, soft cool blue-grey and a touch of warm apricot dawn light, soft early-morning light, low warm sun just above the horizon, tactile pale oak, raw linen, matte ceramic and frosted glass, set in a quiet light-filled room in a modern Swiss office on a clear winter morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/formation",
+      "fichier": "formation.jpg",
+      "page": "accueil",
+      "emplacement": "Accueil et Interventions · formations",
+      "role": "carte-service",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A bright training room with empty chairs arranged in a loose semicircle facing a blank flip chart on an easel, plain white paper, large windows with soft morning light, light wood floor, inviting and open. Landscape composition, aspect ratio 3:2. Cinematic editorial photograph, calm, clear and quietly hopeful mood, palette of deep night blue, pale mist grey, soft cool blue-grey and a touch of warm apricot dawn light, soft early-morning light, low warm sun just above the horizon, tactile pale oak, raw linen, matte ceramic and frosted glass, set in a quiet light-filled room in a modern Swiss office on a clear winter morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/mediation",
+      "fichier": "mediation.jpg",
+      "page": "accueil",
+      "emplacement": "Accueil et Interventions · médiation",
+      "role": "carte-service",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Top-down view of a round pale oak table, two matte ceramic cups of tea placed on opposite sides facing each other, a small glass carafe of water in the middle, soft natural light and gentle shadows, quiet and neutral. Landscape composition, aspect ratio 3:2. Cinematic editorial photograph, calm, clear and quietly hopeful mood, palette of deep night blue, pale mist grey, soft cool blue-grey and a touch of warm apricot dawn light, soft early-morning light, low warm sun just above the horizon, tactile pale oak, raw linen, matte ceramic and frosted glass, set in a quiet light-filled room in a modern Swiss office on a clear winter morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/contact",
+      "fichier": "contact.jpg",
+      "page": "contact",
+      "emplacement": "Contact · ouverture (ordinateur)",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "texte parasite",
+        "paysage qui dérive"
+      ],
+      "consigne": "A steaming ceramic mug and an open blank notebook with a pencil on a wide wooden window sill, outside the window a soft sea of fog below at sunrise with warm apricot light, cosy and calm, objects in the right half of the frame. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Cinematic editorial photograph, calm, clear and quietly hopeful mood, palette of deep night blue, pale mist grey, soft cool blue-grey and a touch of warm apricot dawn light, soft early-morning light, low warm sun just above the horizon, tactile pale oak, raw linen, matte ceramic and frosted glass, set in a quiet light-filled room in a modern Swiss office on a clear winter morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. A quiet light-filled room in a modern Swiss office landscape only, described by its real features: no tea plantation, no rice terraces, no high mountains, no tropical vegetation, no power lines, no pylons, no modern buildings. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/contact",
+      "fichier": "contact-mobile.jpg",
+      "page": "contact",
+      "emplacement": "Contact · ouverture (téléphone)",
+      "role": "ouverture",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "texte parasite",
+        "paysage qui dérive"
+      ],
+      "consigne": "A steaming ceramic mug and an open blank notebook with a pencil on a wide wooden window sill, outside the window a soft sea of fog below at sunrise with warm apricot light, cosy and calm, objects in the right half of the frame. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Cinematic editorial photograph, calm, clear and quietly hopeful mood, palette of deep night blue, pale mist grey, soft cool blue-grey and a touch of warm apricot dawn light, soft early-morning light, low warm sun just above the horizon, tactile pale oak, raw linen, matte ceramic and frosted glass, set in a quiet light-filled room in a modern Swiss office on a clear winter morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. A quiet light-filled room in a modern Swiss office landscape only, described by its real features: no tea plantation, no rice terraces, no high mountains, no tropical vegetation, no power lines, no pylons, no modern buildings. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/diagnostic",
+      "fichier": "diagnostic.jpg",
+      "page": "securite-psychologique",
+      "emplacement": "Sécurité psychologique · et dans votre équipe ?",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "An empty meeting room in soft morning light, chairs around a long table, one chair turned away from the table toward the window, light streaming in, quiet and slightly contemplative, the room in the right half of the frame. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Cinematic editorial photograph, calm, clear and quietly hopeful mood, palette of deep night blue, pale mist grey, soft cool blue-grey and a touch of warm apricot dawn light, soft early-morning light, low warm sun just above the horizon, tactile pale oak, raw linen, matte ceramic and frosted glass, set in a quiet light-filled room in a modern Swiss office on a clear winter morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/404",
+      "fichier": "404.jpg",
+      "page": "404",
+      "emplacement": "Page 404 · image",
+      "role": "404",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "404",
+      "pieges": [],
+      "consigne": "A lone weathered wooden signpost with three blank boards pointing in different directions, standing in thick soft fog, the sun a pale disc behind the mist, gentle and a little humorous, signpost in the right third of the frame. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Cinematic editorial photograph, calm, clear and quietly hopeful mood, palette of deep night blue, pale mist grey, soft cool blue-grey and a touch of warm apricot dawn light, soft early-morning light, low warm sun just above the horizon, tactile pale oak, raw linen, matte ceramic and frosted glass, set in a quiet light-filled room in a modern Swiss office on a clear winter morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}
