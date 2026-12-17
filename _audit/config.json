@@ -1,6 +1,32 @@
 {
-  "pagesTypes": ["/", "/interventions", "/securite-psychologique", "/a-propos", "/contact"],
-  "effets": ["montee-brouillard", "bulle-qui-se-dit", "premier-facteur", "regle-modulable", "ligne-du-parcours", "bulles-qui-se-rejoignent", "aube", "chemin-qui-se-trace", "table-ronde", "cent-quatre-vingts", "quatre-ensemble", "frise-du-parcours", "onde-du-telephone"],
+  "pagesTypes": [
+    "/",
+    "/interventions",
+    "/securite-psychologique",
+    "/a-propos",
+    "/contact"
+  ],
+  "effets": [
+    "montee-brouillard",
+    "bulle-qui-se-dit",
+    "premier-facteur",
+    "regle-modulable",
+    "ligne-du-parcours",
+    "bulles-qui-se-rejoignent",
+    "aube",
+    "chemin-qui-se-trace",
+    "table-ronde",
+    "cent-quatre-vingts",
+    "quatre-ensemble",
+    "frise-du-parcours",
+    "onde-du-telephone",
+    "mots-qui-se-raturent",
+    "prendre-du-recul"
+  ],
   "siteActuel": "www.communik.ch",
-  "lieuxReels": ["Lausanne", "Suisse romande", "Léman"]
+  "lieuxReels": [
+    "Lausanne",
+    "Suisse romande",
+    "Léman"
+  ]
 }

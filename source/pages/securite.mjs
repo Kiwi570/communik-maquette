@@ -69,6 +69,7 @@ export default (c) => html`
     <form class="diagnostic-form" data-diagnostic onsubmit="return false"><div class="diag-pile" data-anime="cascade">
       ${c.a('securite.diagnostic.q').map((q, i) => html`<fieldset class="diag-q"><legend><span class="diag-n">${c.t('securite.diagnostic.groupe')} ${i + 1}</span>${q}</legend>
         <div class="diag-choix">${['oui', 'parfois', 'non'].map((v) => html`<label><input type="radio" name="q${i + 1}" value="${v}"><span>${c.t(`securite.diagnostic.${v}`)}</span></label>`)}</div></fieldset>`)}
+      <p class="diag-progression" aria-hidden="true">${c.t('securite.diagnostic.progression')} <i></i><i></i><i></i><i></i></p>
       <p class="diag-resultat" data-diagnostic-resultat aria-live="polite" data-vide="${c.t('securite.diagnostic.resultatVide')}" data-tout="${c.t('securite.diagnostic.resultatTout')}" data-doute="${c.t('securite.diagnostic.resultatDoute')}">${c.t('securite.diagnostic.resultatVide')}</p>
       <p>${c.lien('contact', { classe: 'bouton', texte: c.t('securite.diagnostic.action') })}</p>
     </div></form>

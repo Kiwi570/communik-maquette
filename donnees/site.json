@@ -2,7 +2,7 @@
   "nom": "Communik",
   "adresse": "https://communik-maquette-gray.vercel.app",
   "siteActuel": "www.communik.ch",
-  "version": 1,
+  "version": 2,
   "langues": ["fr"],
   "navigation": ["accueil", "interventions", "securite", "a-propos", "contact"],
   "actionEntete": { "page": "contact" },

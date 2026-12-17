@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,15 +35,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/newsreader-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
 <style>@font-face{font-family:'Newsreader';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'DM Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Newsreader repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'DM Sans repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#172235">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -173,6 +173,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <div class="diag-choix"><label><input type="radio" name="q2" value="oui"><span>Oui</span></label><label><input type="radio" name="q2" value="parfois"><span>Pas toujours</span></label><label><input type="radio" name="q2" value="non"><span>Non</span></label></div></fieldset><fieldset class="diag-q"><legend><span class="diag-n">Question 3</span>Chacun partage-t-il ses idées en réunion, sans en retenir ?</legend>
         <div class="diag-choix"><label><input type="radio" name="q3" value="oui"><span>Oui</span></label><label><input type="radio" name="q3" value="parfois"><span>Pas toujours</span></label><label><input type="radio" name="q3" value="non"><span>Non</span></label></div></fieldset><fieldset class="diag-q"><legend><span class="diag-n">Question 4</span>Les désaccords s’expriment-ils ouvertement ?</legend>
         <div class="diag-choix"><label><input type="radio" name="q4" value="oui"><span>Oui</span></label><label><input type="radio" name="q4" value="parfois"><span>Pas toujours</span></label><label><input type="radio" name="q4" value="non"><span>Non</span></label></div></fieldset>
+      <p class="diag-progression" aria-hidden="true">Questions répondues <i></i><i></i><i></i><i></i></p>
       <p class="diag-resultat" data-diagnostic-resultat aria-live="polite" data-vide="Répondez aux quatre questions : il n’y a ni bonne ni mauvaise réponse." data-tout="Quatre « oui » : votre équipe a déjà de solides appuis. Un regard extérieur peut aider à les garder." data-doute="Une ou plusieurs réponses hésitent : c’est un bon point de départ pour en parler.">Répondez aux quatre questions : il n’y a ni bonne ni mauvaise réponse.</p>
       <p><a href="/contact" class="bouton" data-libelle="Contact">En parler en 30 minutes</a></p>
     </div></form>

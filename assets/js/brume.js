@@ -4,7 +4,7 @@
    Le pointeur ou le doigt écarte la brume ; elle se referme d'elle-même en une seconde.
    Les étapes de texte changent par paliers (classe .actif, transition en temps), jamais au milieu d'un fondu lié au défilement.
    Sans WebGL : html.sans-webgl (nappes en CSS). Sans JavaScript ou en secours : contenu en flux (site.css). */
-import { boucle } from './socle/index.js?v=1';
+import { boucle } from './socle/index.js?v=2';
 
 const VS = 'attribute vec2 p;varying vec2 v;void main(){v=p*.5+.5;gl_Position=vec4(p,0.,1.);}';
 const FS = `precision mediump float;

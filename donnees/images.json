@@ -235,7 +235,7 @@
     "grok": true,
     "mention": "Illustration générée",
     "beaute": 5,
-    "empreinte": "c756f5467bfb4bf7",
+    "empreinte": "49c2331c3782b28c",
     "ratio": "3:2",
     "largeurs": [
       480,
@@ -283,10 +283,8 @@
         1152
       ]
     },
-    "faible": true,
-    "raisons_faible": [
-      "compression visible"
-    ],
+    "faible": false,
+    "raisons_faible": [],
     "avertissements": [],
     "fichiers": [
       "grok/coaching-480.webp",
@@ -294,9 +292,9 @@
       "grok/coaching-1168.webp"
     ],
     "poids": {
-      "grok/coaching-480.webp": 4808,
-      "grok/coaching-640.webp": 7352,
-      "grok/coaching-1168.webp": 19406
+      "grok/coaching-480.webp": 4796,
+      "grok/coaching-640.webp": 7108,
+      "grok/coaching-1168.webp": 16522
     },
     "media": "c.media({ nom: 'grok/coaching', alt: \"Une chaise vide près d’une grande fenêtre, le matin, un carnet fermé posé sur le rebord\", cadrage: '69% 42%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '3 / 2' })"
   },

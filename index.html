@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,15 +35,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/newsreader-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
 <style>@font-face{font-family:'Newsreader';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'DM Sans';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'Newsreader repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}@font-face{font-family:'DM Sans repli';src:local('Arial'),local('Helvetica Neue'),local('Helvetica'),local('DejaVu Sans'),local('Liberation Sans'),local('Noto Sans');unicode-range:U+202F}</style>
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#172235">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -167,25 +167,53 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <h2 class="constat-titre" data-anime>Vos équipes s’engagent sans compter. Mais osent-elles dire quand <span class="bulle-mots" data-effet="bulle-qui-se-dit"><em>ça ne va pas</em></span>&nbsp;?</h2>
     <div class="constat-corps">
       <p data-anime="mots">Absentéisme, conflits, désengagement : derrière ces mots, il y a souvent des choses qui ne se disent plus. Mon travail : aider vos équipes à retrouver la confiance, et à mieux se parler.</p>
-      <ul class="constat-mots" role="list" data-anime="cascade"><li>Absentéisme</li><li>Conflits</li><li>Désengagement</li></ul>
+      <ul class="constat-mots" role="list" data-effet="mots-qui-se-raturent"><li style="--i:0"><span>Absentéisme</span></li><li style="--i:1"><span>Conflits</span></li><li style="--i:2"><span>Désengagement</span></li></ul>
     </div>
   </div>
 </section>
-<section class="facteur" id="securite">
-  <div class="conteneur facteur-grille">
-    <div class="facteur-texte">
-      <p class="surtitre" data-anime>Ce que la recherche a montré</p>
-      <h2 data-anime="lignes">Le premier facteur des équipes qui marchent</h2>
-      <p data-anime>En 2012, Google étudie 180 de ses équipes (Project Aristotle). Ni les profils, ni les compétences techniques, ni la composition de l’équipe ne font la différence. Cinq facteurs ressortent, et le premier est la sécurité psychologique.</p>
-      <p data-anime><a href="/securite-psychologique" class="lien-fleche" data-libelle="Sécurité psychologique">Comprendre la sécurité psychologique</a></p>
-    </div>
-    <div class="facteur-visuel">
-      <p class="facteur-chiffre"><span class="facteur-nombre" data-compteur="180">180</span><span class="facteur-legende">équipes étudiées par Google</span></p>
-      <ol class="facteur-liste" data-effet="premier-facteur"><li style="--i:0"><span class="facteur-nom">Sécurité psychologique</span><span class="facteur-barre" aria-hidden="true"></span></li><li style="--i:1"><span class="facteur-nom">Fiabilité de l’équipe</span><span class="facteur-barre" aria-hidden="true"></span></li><li style="--i:2"><span class="facteur-nom">Clarté de la structure</span><span class="facteur-barre" aria-hidden="true"></span></li><li style="--i:3"><span class="facteur-nom">Sens personnel</span><span class="facteur-barre" aria-hidden="true"></span></li><li style="--i:4"><span class="facteur-nom">Impact extérieur</span><span class="facteur-barre" aria-hidden="true"></span></li></ol>
+<section class="yann" id="yann">
+  <div class="conteneur yann-grille">
+    <figure class="media yann-media" data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 40%">
+  <picture>
+    <img src="/assets/images/yann-chappuis-1100.webp" srcset="/assets/images/yann-chappuis-480.webp 480w, /assets/images/yann-chappuis-800.webp 800w, /assets/images/yann-chappuis-1100.webp 1100w" sizes="(max-width: 760px) 100vw, 40vw" alt="Yann Chappuis, souriant, en montagne au-dessus d’un lac" width="1100" height="1375" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div class="yann-texte">
+      <p class="surtitre" data-anime>Qui vous accompagne</p>
+      <h2 data-anime="lignes">Yann Chappuis</h2>
+      <p data-anime="mots">Infirmier de formation, je forme des professionnels depuis plus de vingt ans, dans le soin, l’éducation et le monde associatif. Coach et médiateur depuis 2012, je me suis formé à la sécurité psychologique auprès de l’institut Psychsafety.</p>
+      <dl class="yann-chiffres" data-anime="cascade">
+        <div><dt>2012</dt><dd>coach et médiateur depuis</dd></div>
+        <div><dt>20 ans</dt><dd>et plus à former des professionnels</dd></div>
+        <div><dt>Des milliers</dt><dd>de personnes formées</dd></div>
+      </dl>
+      <div class="parcours-ligne" aria-hidden="true"><span class="parcours-trait" data-effet="ligne-du-parcours"></span><span class="parcours-jalon parcours-jalon--a">2012 · coach et médiateur</span><span class="parcours-jalon parcours-jalon--b">2025 · sécurité psychologique</span></div>
+      <p data-anime><a href="/a-propos" class="lien-fleche" data-libelle="À propos">Mon parcours</a></p>
     </div>
   </div>
 </section>
-<section class="formations fond-brume" id="formations">
+<section class="coaching-accueil fond-brume" id="coaching">
+  <div class="conteneur coaching-accueil-grille">
+    <figure class="recul" data-effet="prendre-du-recul">
+      <figure class="media recul-media" data-grok style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/coaching-1168.webp" srcset="/assets/images/grok/coaching-480.webp 480w, /assets/images/grok/coaching-640.webp 640w, /assets/images/grok/coaching-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 45vw" alt="Une chaise vide près d’une grande fenêtre, le matin, un carnet fermé posé sur le rebord" width="1168" height="779" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+      <figcaption class="recul-legende" aria-hidden="true">Prendre du recul</figcaption>
+    </figure>
+    <div class="coaching-accueil-texte">
+      <p class="surtitre" data-anime>Coaching</p>
+      <h2 data-anime="lignes">Coaching individuel et d’équipe</h2>
+      <div class="coaching-accueil-blocs" data-anime="cascade">
+        <div><h3>Pour les cadres</h3><p>Prendre du recul, retrouver de la marge de manœuvre et ajuster sa posture, notamment pour favoriser la confiance et la sécurité psychologique dans son équipe.</p></div>
+        <div><h3>Pour les équipes</h3><p>Nommer ce qui se passe quand les non-dits s’installent ou que la coopération se fragilise, pour pouvoir avancer à nouveau ensemble.</p></div>
+      </div>
+      <p data-anime><a href="/interventions#coaching" class="lien-fleche" data-libelle="Interventions">Le coaching en détail</a></p>
+    </div>
+  </div>
+</section>
+<section class="formations" id="formations">
   <div class="conteneur">
     <div class="formations-tete">
       <div>
@@ -217,27 +245,6 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </div>
   </div>
 </section>
-<section class="yann" id="yann">
-  <div class="conteneur yann-grille">
-    <figure class="media yann-media" data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 40%">
-  <picture>
-    <img src="/assets/images/yann-chappuis-1100.webp" srcset="/assets/images/yann-chappuis-480.webp 480w, /assets/images/yann-chappuis-800.webp 800w, /assets/images/yann-chappuis-1100.webp 1100w" sizes="(max-width: 760px) 100vw, 40vw" alt="Yann Chappuis, souriant, en montagne au-dessus d’un lac" width="1100" height="1375" loading="lazy" decoding="async">
-  </picture>
-</figure>
-    <div class="yann-texte">
-      <p class="surtitre" data-anime>Qui vous accompagne</p>
-      <h2 data-anime="lignes">Yann Chappuis</h2>
-      <p data-anime="mots">Infirmier de formation, je forme des professionnels depuis plus de vingt ans, dans le soin, l’éducation et le monde associatif. Coach et médiateur depuis 2012, je me suis formé à la sécurité psychologique auprès de l’institut Psychsafety.</p>
-      <dl class="yann-chiffres" data-anime="cascade">
-        <div><dt>2012</dt><dd>coach et médiateur depuis</dd></div>
-        <div><dt>20 ans</dt><dd>et plus à former des professionnels</dd></div>
-        <div><dt>Des milliers</dt><dd>de personnes formées</dd></div>
-      </dl>
-      <div class="parcours-ligne" aria-hidden="true"><span class="parcours-trait" data-effet="ligne-du-parcours"></span><span class="parcours-jalon parcours-jalon--a">2012 · coach et médiateur</span><span class="parcours-jalon parcours-jalon--b">2025 · sécurité psychologique</span></div>
-      <p data-anime><a href="/a-propos" class="lien-fleche" data-libelle="À propos">Mon parcours</a></p>
-    </div>
-  </div>
-</section>
 <section class="mediation fond-brume" id="mediation">
   <div class="conteneur mediation-grille">
     <div class="mediation-texte">
@@ -263,7 +270,21 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </div>
   </div>
 </section>
-<section class="appel" id="appel">
+<section class="facteur" id="securite">
+  <div class="conteneur facteur-grille">
+    <div class="facteur-texte">
+      <p class="surtitre" data-anime>Ce que la recherche a montré</p>
+      <h2 data-anime="lignes">Le premier facteur des équipes qui marchent</h2>
+      <p data-anime>En 2012, Google étudie 180 de ses équipes (Project Aristotle). Ni les profils, ni les compétences techniques, ni la composition de l’équipe ne font la différence. Cinq facteurs ressortent, et le premier est la sécurité psychologique.</p>
+      <p data-anime><a href="/securite-psychologique" class="lien-fleche" data-libelle="Sécurité psychologique">Comprendre la sécurité psychologique</a></p>
+    </div>
+    <div class="facteur-visuel">
+      <p class="facteur-chiffre"><span class="facteur-nombre" data-compteur="180">180</span><span class="facteur-legende">équipes étudiées par Google</span></p>
+      <ol class="facteur-liste" data-effet="premier-facteur"><li style="--i:0"><span class="facteur-nom">Sécurité psychologique</span><span class="facteur-barre" aria-hidden="true"></span></li><li style="--i:1"><span class="facteur-nom">Fiabilité de l’équipe</span><span class="facteur-barre" aria-hidden="true"></span></li><li style="--i:2"><span class="facteur-nom">Clarté de la structure</span><span class="facteur-barre" aria-hidden="true"></span></li><li style="--i:3"><span class="facteur-nom">Sens personnel</span><span class="facteur-barre" aria-hidden="true"></span></li><li style="--i:4"><span class="facteur-nom">Impact extérieur</span><span class="facteur-barre" aria-hidden="true"></span></li></ol>
+    </div>
+  </div>
+</section>
+<section class="appel fond-aube" id="appel">
   <span class="appel-soleil" data-effet="aube" aria-hidden="true"></span>
   <div class="conteneur appel-grille">
     <div class="appel-texte">

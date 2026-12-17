@@ -313,6 +313,101 @@
       },
       "effetsRetires": [],
       "notes": ""
+    },
+    {
+      "version": 2,
+      "skill": "v11.2.4",
+      "perimetre": [],
+      "etapes": [
+        {
+          "etape": "v2 : audit qualitatif de l'expérience",
+          "budget": 25,
+          "debut": "2026-12-17T15:25:57+01:00",
+          "fin": "2026-12-17T15:28:42+01:00",
+          "horloge": true
+        },
+        {
+          "etape": "v2 : ajustements",
+          "budget": 40,
+          "debut": "2026-12-17T15:28:42+01:00",
+          "fin": "2026-12-17T15:30:58+01:00",
+          "horloge": true
+        },
+        {
+          "etape": "v2 : audit complet",
+          "budget": 30,
+          "debut": "2026-12-17T15:30:58+01:00",
+          "fin": "2026-12-17T15:59:48+01:00",
+          "horloge": true
+        },
+        {
+          "etape": "v2 : livraison",
+          "budget": 5,
+          "debut": "2026-12-17T15:59:48+01:00",
+          "fin": "",
+          "horloge": true
+        }
+      ],
+      "attentes": [],
+      "allersRetours": 0,
+      "modules": [],
+      "moment": {
+        "famille": "",
+        "phrase": "",
+        "forme": "",
+        "avance": "",
+        "minutes": 0
+      },
+      "wouhaou": null,
+      "audit": {
+        "niveau": "",
+        "echecsPremierPassage": 12,
+        "passes": 2,
+        "minutesDePasses": 22,
+        "relances": 0,
+        "corrections": [],
+        "passesNotees": [
+          {
+            "id": "20261217-153058-complet",
+            "niveau": "complet",
+            "pages": "toutes",
+            "etapes": "toutes",
+            "debut": "2026-12-17T15:30:58+01:00",
+            "fin": "2026-12-17T15:51:03+01:00",
+            "minutes": 20.1,
+            "echecs": 12,
+            "aRegarder": 28,
+            "statut": "échecs",
+            "parControle": {
+              "contraste insuffisant": 9,
+              "photo faible affichée en grand": 3
+            }
+          },
+          {
+            "id": "20261217-155250-complet-cible-partiel",
+            "niveau": "complet",
+            "pages": "/,/interventions",
+            "etapes": "fichiers,mesures",
+            "debut": "2026-12-17T15:52:50+01:00",
+            "fin": "2026-12-17T15:54:57+01:00",
+            "minutes": 2.1,
+            "echecs": 0,
+            "aRegarder": 10,
+            "statut": "complet",
+            "parControle": {}
+          }
+        ],
+        "premierPassage": {
+          "id": "20261217-153058-complet",
+          "echecs": 12,
+          "parControle": {
+            "contraste insuffisant": 9,
+            "photo faible affichée en grand": 3
+          }
+        }
+      },
+      "effetsRetires": [],
+      "notes": ""
     }
   ]
 }

@@ -1,8 +1,8 @@
 /* Effets propres à Communik. Le socle gère l'ouverture, les transitions, l'en-tête, le menu, les boucles,
    les mesures et la bibliothèque d'effets (posés par attributs dans les pages).
    Chaque effet propre porte data-effet="nom-du-plan" (liste effets de _audit/config.json). */
-import { demarrer, boucle, versObjet } from './socle/index.js?v=1';
-import { initBrume } from './brume.js?v=1';
+import { demarrer, boucle, versObjet } from './socle/index.js?v=2';
+import { initBrume } from './brume.js?v=2';
 
 const gsap = window.gsap;
 const $ = (s, r = document) => r.querySelector(s);
@@ -18,6 +18,10 @@ function lieAuDefilement(el, declencheur, { debut = 'top 80%', fin = 'top 30%', 
 function effetsAccueil() {
   /* Constat : « ça ne va pas » s'écrit dans une bulle qui se trace. */
   lieAuDefilement($('[data-effet="bulle-qui-se-dit"]'), '.constat', { debut: 'top 75%', fin: 'top 20%', variable: '--bulle' });
+  /* Constat : absentéisme, conflits, désengagement se raturent l'un après l'autre. */
+  lieAuDefilement($('[data-effet="mots-qui-se-raturent"]'), '.constat', { debut: 'top 60%', fin: 'bottom 70%' });
+  /* Coaching : l'image recule au défilement, on prend du recul. */
+  lieAuDefilement($('[data-effet="prendre-du-recul"]'), '.coaching-accueil', { debut: 'top 85%', fin: 'center 40%' });
   /* Les cinq facteurs : les barres poussent, la première va jusqu'au bout et s'allume. */
   const liste = $('[data-effet="premier-facteur"]');
   if (liste && gsap) {
@@ -74,6 +78,7 @@ function effetsSecurite() {
       if (rep.length < n) sortie.textContent = sortie.dataset.vide;
       else sortie.textContent = rep.every((r) => r === 'oui') ? sortie.dataset.tout : sortie.dataset.doute;
       diag.dataset.reponses = String(rep.length);
+      $$('.diag-progression i', diag).forEach((p, k) => p.classList.toggle('rempli', !!$(`input[name="q${k + 1}"]:checked`, diag)));
     };
     diag.addEventListener('change', maj);
     maj();

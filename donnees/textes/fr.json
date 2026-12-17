@@ -101,13 +101,23 @@
       "titreB": "ça ne va pas",
       "titreC": "?",
       "texte": "Absentéisme, conflits, désengagement : derrière ces mots, il y a souvent des choses qui ne se disent plus. Mon travail : aider vos équipes à retrouver la confiance, et à mieux se parler.",
-      "mots": ["Absentéisme", "Conflits", "Désengagement"]
+      "mots": [
+        "Absentéisme",
+        "Conflits",
+        "Désengagement"
+      ]
     },
     "securite": {
       "surtitre": "Ce que la recherche a montré",
       "titre": "Le premier facteur des équipes qui marchent",
       "texte": "En 2012, Google étudie 180 de ses équipes (Project Aristotle). Ni les profils, ni les compétences techniques, ni la composition de l’équipe ne font la différence. Cinq facteurs ressortent, et le premier est la sécurité psychologique.",
-      "facteurs": ["Sécurité psychologique", "Fiabilité de l’équipe", "Clarté de la structure", "Sens personnel", "Impact extérieur"],
+      "facteurs": [
+        "Sécurité psychologique",
+        "Fiabilité de l’équipe",
+        "Clarté de la structure",
+        "Sens personnel",
+        "Impact extérieur"
+      ],
       "chiffre": "180",
       "chiffreLegende": "équipes étudiées par Google",
       "lien": "Comprendre la sécurité psychologique"
@@ -159,15 +169,56 @@
       "action": "Prendre rendez-vous",
       "ou": "ou appelez directement",
       "alt": "Coucher de soleil au-dessus d’une mer de brouillard, montagnes au loin"
+    },
+    "coaching": {
+      "surtitre": "Coaching",
+      "titre": "Coaching individuel et d’équipe",
+      "cadresTitre": "Pour les cadres",
+      "cadres": "Prendre du recul, retrouver de la marge de manœuvre et ajuster sa posture, notamment pour favoriser la confiance et la sécurité psychologique dans son équipe.",
+      "equipesTitre": "Pour les équipes",
+      "equipes": "Nommer ce qui se passe quand les non-dits s’installent ou que la coopération se fragilise, pour pouvoir avancer à nouveau ensemble.",
+      "recul": "Prendre du recul",
+      "lien": "Le coaching en détail",
+      "alt": "Une chaise vide près d’une grande fenêtre, le matin, un carnet fermé posé sur le rebord"
     }
   },
   "formations": [
-    { "cle": "securite", "titre": "Équipes efficaces et à l’aise : la sécurité psychologique", "public": "Pour cadres et collaborateurs", "principale": true },
-    { "cle": "cnv", "titre": "La Communication Non Violente appliquée au monde professionnel", "public": "Pour mieux se parler, surtout quand c’est difficile", "principale": true },
-    { "cle": "pouvoir", "titre": "Reconnaître les jeux de pouvoir et d’influence", "public": "Conscients et inconscients", "principale": true },
-    { "cle": "duree", "titre": "Tenir dans la durée sans s’épuiser", "public": "Stress et prévention de l’épuisement", "principale": false },
-    { "cle": "corruption", "titre": "Prévenir les risques de corruption", "public": "Risques systémiques et personnels", "principale": false },
-    { "cle": "ralentir", "titre": "Ralentir pour mieux agir", "public": "Pleine conscience, cohérence cardiaque", "principale": false }
+    {
+      "cle": "securite",
+      "titre": "Équipes efficaces et à l’aise : la sécurité psychologique",
+      "public": "Pour cadres et collaborateurs",
+      "principale": true
+    },
+    {
+      "cle": "cnv",
+      "titre": "La Communication Non Violente appliquée au monde professionnel",
+      "public": "Pour mieux se parler, surtout quand c’est difficile",
+      "principale": true
+    },
+    {
+      "cle": "pouvoir",
+      "titre": "Reconnaître les jeux de pouvoir et d’influence",
+      "public": "Conscients et inconscients",
+      "principale": true
+    },
+    {
+      "cle": "duree",
+      "titre": "Tenir dans la durée sans s’épuiser",
+      "public": "Stress et prévention de l’épuisement",
+      "principale": false
+    },
+    {
+      "cle": "corruption",
+      "titre": "Prévenir les risques de corruption",
+      "public": "Risques systémiques et personnels",
+      "principale": false
+    },
+    {
+      "cle": "ralentir",
+      "titre": "Ralentir pour mieux agir",
+      "public": "Pleine conscience, cohérence cardiaque",
+      "principale": false
+    }
   ],
   "interventions": {
     "surtitre": "Comment j’interviens",
@@ -179,7 +230,13 @@
     "info": "30 minutes offertes, par téléphone ou en visio",
     "alt": "Deux fauteuils vides tournés l’un vers l’autre dans une pièce baignée de lumière du matin",
     "sousNav": "Sur cette page",
-    "ancres": { "demarche": "La démarche", "coaching": "Coaching", "formations": "Formations", "mediation": "Médiation", "confiance": "Personne de confiance" },
+    "ancres": {
+      "demarche": "La démarche",
+      "coaching": "Coaching",
+      "formations": "Formations",
+      "mediation": "Médiation",
+      "confiance": "Personne de confiance"
+    },
     "demarche": {
       "titre": "La démarche, en trois temps",
       "t1Titre": "Faisons le point",
@@ -206,13 +263,18 @@
       "principales": "Trois formations principales",
       "autres": "Trois autres formations",
       "action": "Contactez-moi",
-      "sujet": "Demander cette formation"
+      "sujet": "Demander"
     },
     "mediation": {
       "titre": "La médiation",
       "texte": "Certains conflits s’enlisent et coûtent plus cher qu’anticipé. Quand la situation est trop avancée, le coaching et la formation ne suffisent plus, et peuvent même aggraver le conflit.",
       "cadreTitre": "Un cadre",
-      "cadre": ["Structuré", "Neutre", "Sécurisé", "Volontaire"],
+      "cadre": [
+        "Structuré",
+        "Neutre",
+        "Sécurisé",
+        "Volontaire"
+      ],
       "cadreTexte": "La médiation repose sur la participation volontaire de toutes les parties. Si l’une d’elles hésite, je crée d’abord les conditions pour qu’elle puisse s’engager.",
       "processusTitre": "Trois temps",
       "p1": "Exprimer les non-dits",
@@ -250,24 +312,54 @@
     "facteurs": {
       "titre": "Les cinq facteurs du Project Aristotle",
       "texte": "Cinq facteurs de performance et de bien-être, par ordre d’importance.",
-      "liste": ["Sécurité psychologique", "Fiabilité de l’équipe", "Clarté de la structure", "Sens personnel", "Impact extérieur"]
+      "liste": [
+        "Sécurité psychologique",
+        "Fiabilité de l’équipe",
+        "Clarté de la structure",
+        "Sens personnel",
+        "Impact extérieur"
+      ]
     },
     "conditions": {
       "titre": "Quatre conditions, qui se construisent ensemble",
       "texte": "Timothy Clark identifie quatre conditions. Elles ne viennent pas l’une après l’autre : elles se construisent en parallèle.",
       "sans": "Sans cela",
       "liste": [
-        { "nom": "Appartenir", "texte": "Se sentir accepté et traité équitablement.", "sans": "Certains se taisent." },
-        { "nom": "Apprendre", "texte": "Pouvoir se tromper sans étiquette durable.", "sans": "Les erreurs sont cachées." },
-        { "nom": "Contribuer", "texte": "Pouvoir proposer et être entendu au-delà de son poste.", "sans": "L’engagement reste de façade." },
-        { "nom": "Challenger", "texte": "Pouvoir exprimer un désaccord sans risque.", "sans": "Les mauvaises décisions passent, les tensions s’accumulent." }
+        {
+          "nom": "Appartenir",
+          "texte": "Se sentir accepté et traité équitablement.",
+          "sans": "Certains se taisent."
+        },
+        {
+          "nom": "Apprendre",
+          "texte": "Pouvoir se tromper sans étiquette durable.",
+          "sans": "Les erreurs sont cachées."
+        },
+        {
+          "nom": "Contribuer",
+          "texte": "Pouvoir proposer et être entendu au-delà de son poste.",
+          "sans": "L’engagement reste de façade."
+        },
+        {
+          "nom": "Challenger",
+          "texte": "Pouvoir exprimer un désaccord sans risque.",
+          "sans": "Les mauvaises décisions passent, les tensions s’accumulent."
+        }
       ]
     },
     "impact": {
       "titre": "Quel impact sur les organisations ?",
       "texte": "Quand les quatre conditions sont présentes, les équipes deviennent plus créatives, plus engagées et plus performantes. Et ce qui pèse diminue.",
-      "hausse": ["Créativité", "Engagement", "Performance"],
-      "baisse": ["Turnover", "Absentéisme", "Tensions"],
+      "hausse": [
+        "Créativité",
+        "Engagement",
+        "Performance"
+      ],
+      "baisse": [
+        "Turnover",
+        "Absentéisme",
+        "Tensions"
+      ],
       "hausseTitre": "Augmente",
       "baisseTitre": "Diminue",
       "accompagnement": "Pour accompagner ce changement de culture : formations, coaching et points d’étape."
@@ -289,14 +381,27 @@
       "resultatDoute": "Une ou plusieurs réponses hésitent : c’est un bon point de départ pour en parler.",
       "action": "En parler en 30 minutes",
       "alt": "Salle de réunion vide, une chaise tournée vers la fenêtre, lumière qui entre",
-      "groupe": "Question"
+      "groupe": "Question",
+      "progression": "Questions répondues"
     },
     "ressources": {
       "titre": "Pour aller plus loin",
       "liste": [
-        { "titre": "Psychsafety : Organisational Safety and Performance", "note": "En anglais", "url": "https://psychsafety.com" },
-        { "titre": "Les cinq clés de la performance d’équipe selon Google", "note": "Blog Google Cloud", "url": "https://cloud.google.com/blog/fr/products/devops-et-ingenierie-sre/le-succes-par-la-culture-dentreprise-pourquoi-lacceptation-de-lechec-favorise-une-meilleure-livraison-logicielle?hl=fr" },
-        { "titre": "Livre blanc : la sécurité psychologique au travail", "note": "Loyco", "url": "https://www.loyco.ch/actualites/livre-blanc-la-securite-psychologique-au-travail/" }
+        {
+          "titre": "Psychsafety : Organisational Safety and Performance",
+          "note": "En anglais",
+          "url": "https://psychsafety.com"
+        },
+        {
+          "titre": "Les cinq clés de la performance d’équipe selon Google",
+          "note": "Blog Google Cloud",
+          "url": "https://cloud.google.com/blog/fr/products/devops-et-ingenierie-sre/le-succes-par-la-culture-dentreprise-pourquoi-lacceptation-de-lechec-favorise-une-meilleure-livraison-logicielle?hl=fr"
+        },
+        {
+          "titre": "Livre blanc : la sécurité psychologique au travail",
+          "note": "Loyco",
+          "url": "https://www.loyco.ch/actualites/livre-blanc-la-securite-psychologique-au-travail/"
+        }
       ],
       "nouvelOnglet": "s’ouvre dans un nouvel onglet"
     },
@@ -327,12 +432,24 @@
     },
     "themes": {
       "titre": "Les thèmes que je travaille",
-      "liste": ["Communication non violente", "Stress et prévention du burn-out", "Sortir des jeux de pouvoir et de la manipulation", "Estime de soi", "Pleine conscience", "Sécurité psychologique"]
+      "liste": [
+        "Communication non violente",
+        "Stress et prévention du burn-out",
+        "Sortir des jeux de pouvoir et de la manipulation",
+        "Estime de soi",
+        "Pleine conscience",
+        "Sécurité psychologique"
+      ]
     },
     "publics": {
       "titre": "Avec qui",
       "texte": "Des entreprises et des particuliers. Des cadres qui veulent prendre du recul, des équipes qui veulent se reparler, des personnes qui traversent une période difficile.",
-      "liste": ["Entreprises", "Cadres", "Équipes", "Particuliers"]
+      "liste": [
+        "Entreprises",
+        "Cadres",
+        "Équipes",
+        "Particuliers"
+      ]
     },
     "brouillard": {
       "titre": "Au-dessus du brouillard",
@@ -362,13 +479,26 @@
     "emailChamp": "E-mail",
     "tel": "Téléphone (facultatif)",
     "sujet": "Ce qui vous amène",
-    "sujets": { "coaching": "Coaching", "formation": "Formation", "mediation": "Médiation", "confiance": "Personne de confiance", "autre": "Autre chose" },
+    "sujets": {
+      "coaching": "Coaching",
+      "formation": "Formation",
+      "mediation": "Médiation",
+      "confiance": "Personne de confiance",
+      "autre": "Autre chose"
+    },
     "mode": "Je préfère",
     "modeTel": "Par téléphone",
     "modeVisio": "En visio",
     "message": "Message",
     "donnees": "Vos données servent uniquement à vous répondre (nLPD). <span>Politique de confidentialité : à compléter.</span>",
-    "envoyer": "Envoyer (simulation)"
+    "envoyer": "Envoyer (simulation)",
+    "apresTitre": "Ensuite, en trois temps",
+    "apres": [
+      "Faisons le point : 30 minutes offertes, par téléphone ou en visio.",
+      "Évaluer votre environnement, vos enjeux et vos besoins.",
+      "Accompagner, sur mesure : coaching, formation ou médiation."
+    ],
+    "lieuTitre": "Où"
   },
   "introuvable": {
     "titre": "Perdu dans le brouillard ?",

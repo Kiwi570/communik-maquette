@@ -24,8 +24,12 @@ export default (c) => html`
       <dl class="ct-coord">
         <div class="ct-tel"><dt>${c.t('contact.telephone')}</dt><dd><span class="onde" data-effet="onde-du-telephone" aria-hidden="true"></span><a href="tel:${c.site.contact.telephoneLien}">${c.site.contact.telephone}</a></dd></div>
         <div><dt>${c.t('contact.email')}</dt><dd><a href="mailto:${c.site.contact.email}">${c.site.contact.email}</a></dd></div>
-        <div><dt>${c.t('commun.piedContact')}</dt><dd>Yann Chappuis · ${c.t('contact.lieu')}</dd></div>
+        <div class="ct-lieu"><dt>${c.t('contact.lieuTitre')}</dt><dd>Yann Chappuis · ${c.t('contact.lieu')}</dd></div>
       </dl>
+      <div class="ct-apres" data-anime="cascade">
+        <h3>${c.t('contact.apresTitre')}</h3>
+        <ol role="list">${c.a('contact.apres').map((x) => html`<li><span>${x}</span></li>`)}</ol>
+      </div>
     </div>
     <div class="ct-form-cadre" data-anime><form data-formulaire class="formulaire ct-form" action="#" novalidate>
       <h2 class="ct-form-titre">${c.t('contact.formTitre')}</h2>

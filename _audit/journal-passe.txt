@@ -5,18 +5,18 @@
 … mesures
   17/234
   42/234
-  70/234
-  95/234
-  124/234
-  154/234
-  173/234
-  199/234
-  218/234
-  fait en 292 s
+  72/234
+  98/234
+  127/234
+  159/234
+  178/234
+  203/234
+  227/234
+  fait en 282 s
 … mesures:balayage
-  fait en 48 s
+  fait en 47 s
 … films
-  fait en 142 s
+  fait en 136 s
 … bords
   fait en 64 s
 … parcours:intro
@@ -24,7 +24,7 @@
 … parcours:menu
   fait en 4 s
 … parcours:liens
-  fait en 75 s
+  fait en 74 s
 … parcours:hauteur
   fait en 38 s
 … parcours:projet
@@ -32,16 +32,16 @@
 … ecran
   fait en 13 s
 … fluidite
-  fait en 183 s
+  fait en 180 s
 … mouvement
   fait en 120 s
 … vitesse
-  fait en 15 s
+  fait en 16 s
 … captures
-  fait en 136 s
+  fait en 138 s
 … safari
   fait en 0 s
 
-Échecs : 3 · À regarder : 28 · Non lancé : 1
-Relancer seulement ce qui a échoué : node _audit/audit.mjs --complet --pages=/,/securite-psychologique --seulement=fichiers,mesures,fluidite
-Rapport : /home/claude/communik-maquette/_audit/rapport/rapport.md (passe 20261217-141524-complet)
+Échecs : 12 · À regarder : 28 · Non lancé : 1
+Relancer seulement ce qui a échoué : node _audit/audit.mjs --complet --pages=/ --seulement=fichiers,mesures
+Rapport : /home/claude/communik-maquette/_audit/rapport/rapport.md (passe 20261217-153058-complet)

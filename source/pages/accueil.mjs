@@ -1,6 +1,6 @@
 /* Accueil · direction « Au-dessus du brouillard ».
    1. Le moment (data-moment) : la montée à travers la mer de brouillard, scène collante pilotée par le défilement.
-   2. Constat · 3. Sécurité psychologique · 4. Formations · 5. Yann · 6. Médiation · 7. Appel. */
+   2. Constat · 3. Yann · 4. Coaching · 5. Formations · 6. Médiation · 7. Sécurité psychologique · 8. Appel (à l'aube). */
 import { html, brut } from '../../outils/gabarit.mjs';
 
 export const page = { cle: 'accueil', fichier: 'index', imagePartage: 'brouillard-coucher-1000.webp' };
@@ -78,27 +78,48 @@ export default (c) => html`
     <h2 class="constat-titre" data-anime>${c.t('accueil.manifeste.titreA')} <span class="bulle-mots" data-effet="bulle-qui-se-dit"><em>${c.t('accueil.manifeste.titreB')}</em></span>&nbsp;${c.t('accueil.manifeste.titreC')}</h2>
     <div class="constat-corps">
       <p data-anime="mots">${c.t('accueil.manifeste.texte')}</p>
-      <ul class="constat-mots" role="list" data-anime="cascade">${c.a('accueil.manifeste.mots').map((m) => html`<li>${m}</li>`)}</ul>
+      <ul class="constat-mots" role="list" data-effet="mots-qui-se-raturent">${c.a('accueil.manifeste.mots').map((m, i) => html`<li style="--i:${i}"><span>${m}</span></li>`)}</ul>
     </div>
   </div>
 </section>
 
-<section class="facteur" id="securite">
-  <div class="conteneur facteur-grille">
-    <div class="facteur-texte">
-      <p class="surtitre" data-anime>${c.t('accueil.securite.surtitre')}</p>
-      <h2 data-anime="lignes">${c.t('accueil.securite.titre')}</h2>
-      <p data-anime>${c.t('accueil.securite.texte')}</p>
-      <p data-anime>${c.lien('securite', { classe: 'lien-fleche', texte: c.t('accueil.securite.lien') })}</p>
-    </div>
-    <div class="facteur-visuel">
-      <p class="facteur-chiffre"><span class="facteur-nombre" data-compteur="180">180</span><span class="facteur-legende">${c.t('accueil.securite.chiffreLegende')}</span></p>
-      <ol class="facteur-liste" data-effet="premier-facteur">${c.a('accueil.securite.facteurs').map((f, i) => html`<li style="--i:${i}"><span class="facteur-nom">${f}</span><span class="facteur-barre" aria-hidden="true"></span></li>`)}</ol>
+<section class="yann" id="yann">
+  <div class="conteneur yann-grille">
+    ${c.media({ nom: 'yann-chappuis', alt: c.s('accueil.yann.alt'), classe: 'yann-media', cadrage: '50% 40%', sizes: '(max-width: 760px) 100vw, 40vw', attrs: 'data-fx="parallaxe" data-fx-force="8"' })}
+    <div class="yann-texte">
+      <p class="surtitre" data-anime>${c.t('accueil.yann.surtitre')}</p>
+      <h2 data-anime="lignes">${c.t('accueil.yann.titre')}</h2>
+      <p data-anime="mots">${c.t('accueil.yann.texte')}</p>
+      <dl class="yann-chiffres" data-anime="cascade">
+        <div><dt>${c.t('accueil.yann.c1')}</dt><dd>${c.t('accueil.yann.c1l')}</dd></div>
+        <div><dt>${c.t('accueil.yann.c2')}</dt><dd>${c.t('accueil.yann.c2l')}</dd></div>
+        <div><dt>${c.t('accueil.yann.c3')}</dt><dd>${c.t('accueil.yann.c3l')}</dd></div>
+      </dl>
+      <div class="parcours-ligne" aria-hidden="true"><span class="parcours-trait" data-effet="ligne-du-parcours"></span><span class="parcours-jalon parcours-jalon--a">${c.t('accueil.yann.jalon1')}</span><span class="parcours-jalon parcours-jalon--b">${c.t('accueil.yann.jalon2')}</span></div>
+      <p data-anime>${c.lien('a-propos', { classe: 'lien-fleche', texte: c.t('accueil.yann.lien') })}</p>
     </div>
   </div>
 </section>
 
-<section class="formations fond-brume" id="formations">
+<section class="coaching-accueil fond-brume" id="coaching">
+  <div class="conteneur coaching-accueil-grille">
+    <figure class="recul" data-effet="prendre-du-recul">
+      ${c.media({ nom: 'grok/coaching', alt: c.s('accueil.coaching.alt'), classe: 'recul-media', sizes: '(max-width: 760px) 100vw, 45vw' })}
+      <figcaption class="recul-legende" aria-hidden="true">${c.t('accueil.coaching.recul')}</figcaption>
+    </figure>
+    <div class="coaching-accueil-texte">
+      <p class="surtitre" data-anime>${c.t('accueil.coaching.surtitre')}</p>
+      <h2 data-anime="lignes">${c.t('accueil.coaching.titre')}</h2>
+      <div class="coaching-accueil-blocs" data-anime="cascade">
+        <div><h3>${c.t('accueil.coaching.cadresTitre')}</h3><p>${c.t('accueil.coaching.cadres')}</p></div>
+        <div><h3>${c.t('accueil.coaching.equipesTitre')}</h3><p>${c.t('accueil.coaching.equipes')}</p></div>
+      </div>
+      <p data-anime>${c.lien('interventions', { ancre: 'coaching', classe: 'lien-fleche', texte: c.t('accueil.coaching.lien') })}</p>
+    </div>
+  </div>
+</section>
+
+<section class="formations" id="formations">
   <div class="conteneur">
     <div class="formations-tete">
       <div>
@@ -127,24 +148,6 @@ export default (c) => html`
   </div>
 </section>
 
-<section class="yann" id="yann">
-  <div class="conteneur yann-grille">
-    ${c.media({ nom: 'yann-chappuis', alt: c.s('accueil.yann.alt'), classe: 'yann-media', cadrage: '50% 40%', sizes: '(max-width: 760px) 100vw, 40vw', attrs: 'data-fx="parallaxe" data-fx-force="8"' })}
-    <div class="yann-texte">
-      <p class="surtitre" data-anime>${c.t('accueil.yann.surtitre')}</p>
-      <h2 data-anime="lignes">${c.t('accueil.yann.titre')}</h2>
-      <p data-anime="mots">${c.t('accueil.yann.texte')}</p>
-      <dl class="yann-chiffres" data-anime="cascade">
-        <div><dt>${c.t('accueil.yann.c1')}</dt><dd>${c.t('accueil.yann.c1l')}</dd></div>
-        <div><dt>${c.t('accueil.yann.c2')}</dt><dd>${c.t('accueil.yann.c2l')}</dd></div>
-        <div><dt>${c.t('accueil.yann.c3')}</dt><dd>${c.t('accueil.yann.c3l')}</dd></div>
-      </dl>
-      <div class="parcours-ligne" aria-hidden="true"><span class="parcours-trait" data-effet="ligne-du-parcours"></span><span class="parcours-jalon parcours-jalon--a">${c.t('accueil.yann.jalon1')}</span><span class="parcours-jalon parcours-jalon--b">${c.t('accueil.yann.jalon2')}</span></div>
-      <p data-anime>${c.lien('a-propos', { classe: 'lien-fleche', texte: c.t('accueil.yann.lien') })}</p>
-    </div>
-  </div>
-</section>
-
 <section class="mediation fond-brume" id="mediation">
   <div class="conteneur mediation-grille">
     <div class="mediation-texte">
@@ -167,7 +170,22 @@ export default (c) => html`
   </div>
 </section>
 
-<section class="appel" id="appel">
+<section class="facteur" id="securite">
+  <div class="conteneur facteur-grille">
+    <div class="facteur-texte">
+      <p class="surtitre" data-anime>${c.t('accueil.securite.surtitre')}</p>
+      <h2 data-anime="lignes">${c.t('accueil.securite.titre')}</h2>
+      <p data-anime>${c.t('accueil.securite.texte')}</p>
+      <p data-anime>${c.lien('securite', { classe: 'lien-fleche', texte: c.t('accueil.securite.lien') })}</p>
+    </div>
+    <div class="facteur-visuel">
+      <p class="facteur-chiffre"><span class="facteur-nombre" data-compteur="180">180</span><span class="facteur-legende">${c.t('accueil.securite.chiffreLegende')}</span></p>
+      <ol class="facteur-liste" data-effet="premier-facteur">${c.a('accueil.securite.facteurs').map((f, i) => html`<li style="--i:${i}"><span class="facteur-nom">${f}</span><span class="facteur-barre" aria-hidden="true"></span></li>`)}</ol>
+    </div>
+  </div>
+</section>
+
+<section class="appel fond-aube" id="appel">
   <span class="appel-soleil" data-effet="aube" aria-hidden="true"></span>
   <div class="conteneur appel-grille">
     <div class="appel-texte">
